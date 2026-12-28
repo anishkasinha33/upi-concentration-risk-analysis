@@ -1,0 +1,12 @@
+NPCI "UPI Applications" table - footnotes as published on NPCI's Ecosystem Statistics page
+Copied: 05-Dec-2026
+
+* App volume in table is basis the Payer App logic, i.e the financial transaction is attributed to the PSP in UPI on the Payer's side.
+* All B2C (Business to Customer) & B2B (Business to Business) transactions is attributed to respective PSP.
+* From January 2021 onwards, 'On-us Transactions' in UPI that are not processed and settled through the UPI Central System is shown under 'On-us Transactions' column.
+* Apps which has volume less than 20,000 is included under 'Other Apps'.
+* BHIM Volume is inclusive of *99# volume.
+* WhatsApp*: Limit restrictions on user onboarding has been removed since 31st Dec 2024
+* 3rd Party Apps (TPAP) Volume Market Share statistics excludes the cross-border transactions and new/recent features
+* On Us transactions of Airtel Payments Bank Apps have been incoroprated in B2B Payments
+* # Denotes 3rd Party Apps (TPAP)

@@ -1,0 +1,1201 @@
+month,rank,bank,bank_type,total_volume_mn,approved_pct,bd_pct,td_pct,debit_reversal_mn,debit_reversal_success_pct,bank_raw
+2024-11,1,State Bank of India,Public sector bank,4182.13,93.11,6.32,0.57,11.62,95.24,State Bank of India
+2024-11,2,HDFC Bank,Private sector bank,1305.92,94.07,5.83,0.09,3.64,98.16,HDFC Bank Ltd.
+2024-11,3,Bank of Baroda,Public sector bank,1035.67,92.1,7.85,0.04,2.98,97.92,Bank of Baroda
+2024-11,4,Union Bank of India,Public sector bank,990.08,92.48,7.29,0.23,3.33,79.15,Union Bank Of India
+2024-11,5,Punjab National Bank,Public sector bank,881.89,91.05,8.85,0.1,2.69,98.84,Punjab national Bank
+2024-11,6,Kotak Mahindra Bank,Private sector bank,804.07,90.49,9.28,0.23,2.31,90.77,Kotak Mahindra Bank
+2024-11,7,Axis Bank,Private sector bank,764.59,94.2,5.78,0.01,1.93,98.27,Axis Bank Ltd.
+2024-11,8,Canara Bank,Public sector bank,760.29,92.32,7.25,0.43,2.87,79.06,Canara Bank
+2024-11,9,ICICI Bank,Private sector bank,651.55,95.26,4.56,0.18,1.65,96.03,ICICI Bank Ltd.
+2024-11,10,Bank of India,Public sector bank,497.26,91.8,6.55,1.65,3.73,46.64,Bank Of India
+2024-11,11,Indian Bank,Public sector bank,484.6,92.78,7.05,0.17,1.58,84.18,Indian Bank
+2024-11,12,Airtel Payments Bank,Payments bank,471.39,87.28,11.79,0.93,2.74,82.86,Airtel Payments Bank Ltd.
+2024-11,13,India Post Payments Bank,Payments bank,410.33,86.44,11.98,1.58,1.8,68.2,India Post Payments Bank Ltd.
+2024-11,14,Indian Overseas Bank,Public sector bank,232.93,93.11,6.67,0.22,0.88,91.2,Indian Overseas Bank
+2024-11,15,Federal Bank,Private sector bank,230.2,91.8,8.01,0.19,0.57,97.78,Federal Bank Ltd.
+2024-11,16,Central Bank of India,Public sector bank,223.46,86.59,12.34,1.07,0.9,80.64,Central Bank of India
+2024-11,17,UCO Bank,Public sector bank,206.37,91.88,8.02,0.1,0.68,89.84,UCO Bank
+2024-11,18,IndusInd Bank,Private sector bank,172.82,88.99,10.73,0.29,0.64,88.52,Indusind Bank Ltd.
+2024-11,19,IDBI Bank,Private sector bank,171.56,93.05,6.79,0.16,0.57,91.58,IDBI Bank Ltd.
+2024-11,20,Bank of Maharashtra,Public sector bank,167.64,92.54,7.31,0.15,0.49,89.66,Bank of Maharashtra
+2024-11,21,Fino Payments Bank,Payments bank,161.47,92.82,7.06,0.12,0.69,90.58,Fino Payments Bank Ltd.
+2024-11,22,Yes Bank,Private sector bank,155.3,83.24,16.36,0.4,0.52,58.31,YES Bank Ltd.
+2024-11,23,Karnataka Bank,Private sector bank,122.37,91.67,7.33,1.01,0.56,66.08,Karnataka Bank
+2024-11,24,IDFC Bank,Private sector bank,93.14,91.39,8.41,0.2,0.16,0.29,IDFC Bank Ltd.
+2024-11,25,Jammu and Kashmir Bank,Private sector bank,76.44,90.29,5.42,4.29,1.42,17.72,The Jammu & Kashmir Bank Limited
+2024-11,26,Karur Vysya Bank,Private sector bank,76.29,92.7,7.11,0.19,0.21,95.76,Karur Vysya Bank
+2024-11,27,Bandhan Bank,Private sector bank,70.96,93.36,5.09,1.55,0.39,88.49,Bandhan Bank limited
+2024-11,28,AU Small Finance Bank,Small finance bank,70.55,88.57,11.23,0.2,0.22,97.17,AU Small Finance Bank
+2024-11,29,Tri O Tech Solutions Private,Other,67.2,100,0,0,,,Tri O Tech Solutions Private Limited
+2024-11,30,South Indian Bank,Private sector bank,62.85,94.65,5.28,0.07,0.13,99.31,The South Indian Bank Limited
+2024-11,31,Punjab and Sind Bank,Public sector bank,45.44,91.51,8.4,0.1,0.18,97.14,Punjab and Sind Bank
+2024-11,32,Ujjivan Small Finance Bank,Small finance bank,45.21,94.64,4.99,0.38,0.17,81.7,Ujjivan Small Finance Bank Limited
+2024-11,33,City Union Bank,Private sector bank,44.74,92.56,7.28,0.16,0.1,99.52,City Union Bank
+2024-11,34,Tamilnad Mercantile Bank,Private sector bank,42.47,91.84,7.7,0.46,0.13,75.6,Tamilnad Mercantile Bank Limited
+2024-11,35,Kerala Gramin Bank,Regional rural bank,39.89,87.74,6.37,5.89,0.74,64.31,Kerala Gramin Bank
+2024-11,36,Equitas Small Finance Bank,Small finance bank,31.78,91.99,7.98,0.03,0.1,98.07,Equitas Small Finance Bank
+2024-11,37,Andhra Pradesh Grameena Vikas Bank,Regional rural bank,31.66,82.74,11.59,5.67,0.36,65.41,Andhra Pradesh Grameena Vikas Bank
+2024-11,38,Karnataka Gramin Bank,Regional rural bank,30.31,88.07,8.52,3.41,0.38,72.85,Karnataka Gramin Bank
+2024-11,39,Baroda U.P. Bank,Regional rural bank,29.74,91.65,6.65,1.69,0.28,44.05,Baroda U.P. Bank
+2024-11,40,Jio Payments Bank,Payments bank,28.8,87.77,10.99,1.24,0.21,99.25,JIO Payments Bank Ltd
+2024-11,41,DBS Bank India,Foreign bank,28.24,92.03,7.53,0.44,0.11,71.54,DBS Bank India Limited
+2024-11,42,ESAF Small Finance Bank,Small finance bank,27.19,95.5,4.39,0.11,0.08,98.12,ESAF Small Finance Bank Ltd
+2024-11,43,Rajasthan Marudhara Gramin Bank,Regional rural bank,26.47,85.94,11.8,2.26,0.11,81.31,Rajasthan Marudhara Gramin Bank
+2024-11,44,Standard Chartered Bank,Foreign bank,25.87,95.57,3.79,0.64,0.08,81.38,Standard Chartered Bank
+2024-11,45,Maharashtra Gramin Bank,Regional rural bank,25.8,86.35,12.55,1.09,0.11,64.26,Maharashtra Gramin Bank
+2024-11,46,Saraswat Co-operative Bank,Co-operative bank,25.49,93.87,5.99,0.14,0.08,87.37,Saraswat Co-operative Bank
+2024-11,47,NSDL Payments Bank,Payments bank,24.28,86.08,12.61,1.31,0.2,6.11,NSDL Payments Bank Limited
+2024-11,48,RBL Bank,Private sector bank,23.47,91.69,7.95,0.35,0.09,63.63,RBL Bank Ltd.
+2024-11,49,Andhra Pragathi Grameena Bank,Regional rural bank,21.61,83.33,10.78,5.89,0.38,53.99,Andhra Pragathi Grameena Bank
+2024-11,50,Sarva Haryana Gramin Bank,Regional rural bank,20.09,93.42,6.14,0.44,0.11,68.48,Sarva Haryana Gramin Bank
+2024-12,1,State Bank of India,Public sector bank,4540.13,92.94,6.58,0.48,13.76,93.82,State Bank of India
+2024-12,2,HDFC Bank,Private sector bank,1403.46,93.89,6.02,0.09,4.4,99.79,HDFC Bank Ltd.
+2024-12,3,Bank of Baroda,Public sector bank,1125.93,91.71,8.19,0.1,3.32,98.96,Bank of Baroda
+2024-12,4,Union Bank of India,Public sector bank,1070.69,91.91,7.96,0.13,3.4,83.49,Union Bank of India
+2024-12,5,Punjab National Bank,Public sector bank,954.15,89.81,9.28,0.91,3.59,88.47,Punjab National Bank
+2024-12,6,Kotak Mahindra Bank,Private sector bank,872.07,90.25,9.7,0.05,2.31,93.59,Kotak Mahindra Bank
+2024-12,7,Canara Bank,Public sector bank,818.65,91.7,7.62,0.68,3.6,68.86,Canara Bank
+2024-12,8,Axis Bank,Private sector bank,810.01,93.8,6.17,0.03,1.93,98.02,Axis Bank Ltd.
+2024-12,9,ICICI Bank,Private sector bank,700.67,95.17,4.72,0.11,1.69,94.66,ICICI Bank Ltd.
+2024-12,10,Bank of India,Public sector bank,540.44,93.08,6.82,0.11,1.75,92.16,Bank Of India
+2024-12,11,Indian Bank,Public sector bank,524.93,92.51,7.36,0.13,1.91,82.89,Indian Bank
+2024-12,12,Airtel Payments Bank,Payments bank,521.02,87.15,12.67,0.18,2.05,97.38,Airtel Payments Bank Limited
+2024-12,13,India Post Payments Bank,Payments bank,459.83,82.62,13.15,4.22,4.54,32.85,India Post Payments Bank Ltd.
+2024-12,14,Indian Overseas Bank,Public sector bank,257.21,92.36,6.99,0.65,0.97,95.86,Indian Overseas Bank
+2024-12,15,Federal Bank,Private sector bank,245.26,91.87,8.07,0.06,0.56,98.82,Federal Bank Ltd.
+2024-12,16,Central Bank of India,Public sector bank,244.52,85.92,13.64,0.43,0.84,93.32,Central Bank of India
+2024-12,17,UCO Bank,Public sector bank,225.35,91.63,8.24,0.12,0.8,88.67,UCO Bank
+2024-12,18,Bank of Maharashtra,Public sector bank,188.42,92.05,7.48,0.48,0.76,69.76,Bank of Maharashtra
+2024-12,19,IDBI Bank,Private sector bank,186.2,92.96,6.78,0.26,0.67,79.53,IDBI Bank Ltd.
+2024-12,20,IndusInd Bank,Private sector bank,185.78,88.29,11.53,0.18,0.73,79.14,Indusind Bank Ltd.
+2024-12,21,Fino Payments Bank,Payments bank,175.75,92.78,7.14,0.08,0.69,93.93,Fino Payments Bank Ltd.
+2024-12,22,Yes Bank,Private sector bank,167.84,83.65,15.97,0.37,0.6,54.97,Yes Bank Ltd.
+2024-12,23,Karnataka Bank,Private sector bank,132.76,92.27,7.65,0.08,0.36,98.5,Karnataka Bank
+2024-12,24,IDFC Bank,Private sector bank,100.59,90.89,9.08,0.03,0.27,95.77,IDFC Bank Ltd.
+2024-12,25,Karur Vysya Bank,Private sector bank,83.14,92.16,7.44,0.39,0.24,87.62,Karur Vysya Bank
+2024-12,26,Jammu and Kashmir Bank,Private sector bank,81.64,90.33,5.78,3.89,1.36,51.28,The Jammu & Kashmir Bank Limited
+2024-12,27,Bandhan Bank,Private sector bank,76.61,92.36,5.3,2.34,0.66,63.34,Bandhan Bank limited
+2024-12,28,Tri O Tech Solutions Private,Other,75.47,100,0,0,0,0,Tri O Tech Solutions Private Limited
+2024-12,29,AU Small Finance Bank,Small finance bank,74.62,85.93,13.75,0.32,0.33,69.12,AU Small Finance Bank
+2024-12,30,South Indian Bank,Private sector bank,66.9,94.45,5.46,0.09,0.15,98.66,The South Indian Bank Limited
+2024-12,31,Punjab and Sind Bank,Public sector bank,49.27,90.85,8.92,0.23,0.23,91.75,Punjab and Sind Bank
+2024-12,32,City Union Bank,Private sector bank,48.89,92.29,7.58,0.13,0.1,99.74,City Union Bank
+2024-12,33,Ujjivan Small Finance Bank,Small finance bank,48.39,94.34,4.94,0.72,0.23,67.99,Ujjivan Small Finance Bank Limited
+2024-12,34,Tamilnad Mercantile Bank,Private sector bank,46.51,92.08,7.65,0.27,0.12,82.67,Tamilnad Mercantile Bank Limited
+2024-12,35,Kerala Gramin Bank,Regional rural bank,41.21,88.28,6.77,4.95,0.67,56.93,Kerala Gramin Bank
+2024-12,36,Jio Payments Bank,Payments bank,33.99,87.33,11.83,0.83,0.18,97.31,JIO Payments Bank Ltd
+2024-12,37,Baroda U.P. Bank,Regional rural bank,33.15,91.84,6.86,1.29,0.22,64.08,Baroda U.P. Bank
+2024-12,38,Equitas Small Finance Bank,Small finance bank,32.91,91.17,8.77,0.06,0.1,97.59,Equitas Small Finance Bank
+2024-12,39,Karnataka Gramin Bank,Regional rural bank,32.82,86.77,8.87,4.36,0.51,50.11,Karnataka Gramin Bank
+2024-12,40,DBS Bank India,Foreign bank,30.61,92.52,7.38,0.1,0.08,96.48,DBS Bank India Limited
+2024-12,41,Andhra Pradesh Grameena Vikas Bank,Regional rural bank,29.81,84.21,14.15,1.64,0.2,54.38,Andhra Pradesh Grameena Vikas Bank
+2024-12,42,ESAF Small Finance Bank,Small finance bank,29.55,95.4,4.57,0.03,0.08,98.59,ESAF Small Finance Bank Ltd
+2024-12,43,Maharashtra Gramin Bank,Regional rural bank,29.54,84.9,12.07,3.03,0.16,53.16,Maharashtra Gramin Bank
+2024-12,44,Rajasthan Marudhara Gramin Bank,Regional rural bank,29.43,85.89,12.33,1.79,0.18,62.47,Rajasthan Marudhara Gramin Bank
+2024-12,45,RBL Bank,Private sector bank,28.58,92.56,7.22,0.22,0.09,71.83,RBL Bank Ltd.
+2024-12,46,NSDL Payments Bank,Payments bank,28.19,85.11,13.49,1.4,0.24,56.65,NSDL Payments Bank Limited
+2024-12,47,Saraswat Co-operative Bank,Co-operative bank,28.07,93.6,6.03,0.37,0.11,72.6,Saraswat Co-operative Bank
+2024-12,48,Standard Chartered Bank,Foreign bank,27.55,94.79,3.92,1.3,0.07,84.7,Standard Chartered Bank
+2024-12,49,Andhra Pragathi Grameena Bank,Regional rural bank,26.11,75.39,13.44,11.16,1.03,69.79,Andhra Pragathi Grameena Bank
+2024-12,50,Sarva Haryana Gramin Bank,Regional rural bank,21.42,89.43,6.11,4.46,0.38,60.41,Sarva Haryana Gramin Bank
+2025-01,1,State Bank of India,Public sector bank,4664.49,91.22,7.93,0.84,15.63,97.06,State Bank of India
+2025-01,2,HDFC Bank,Private sector bank,1419.33,93.64,6.28,0.08,4.12,98.91,HDFC Bank Ltd.
+2025-01,3,Bank of Baroda,Public sector bank,1159.99,91.22,8.5,0.28,3.31,97.33,Bank of Baroda
+2025-01,4,Union Bank of India,Public sector bank,1086.26,91.25,8.07,0.68,5.11,56.75,Union Bank of India
+2025-01,5,Punjab National Bank,Public sector bank,976.62,89.56,10.31,0.13,2.99,98.61,Punjab National Bank
+2025-01,6,Kotak Mahindra Bank,Private sector bank,889.41,89.73,10.22,0.06,2.24,89.54,Kotak Mahindra Bank
+2025-01,7,Canara Bank,Public sector bank,835.68,91.83,7.8,0.37,3.08,79.91,Canara Bank
+2025-01,8,Axis Bank,Private sector bank,821.68,93.47,6.51,0.02,1.83,95.14,Axis Bank Ltd.
+2025-01,9,ICICI Bank,Private sector bank,692.71,94.98,4.96,0.06,1.36,98.36,ICICI Bank Ltd.
+2025-01,10,Bank of India,Public sector bank,556.22,92.58,7.05,0.37,2.28,72.53,Bank Of India
+2025-01,11,Airtel Payments Bank,Payments bank,553.22,85.84,13.72,0.45,2.47,93.68,Airtel Payments Bank Limited
+2025-01,12,Indian Bank,Public sector bank,539.83,91.9,8.04,0.06,1.33,93.95,Indian Bank
+2025-01,13,India Post Payments Bank,Payments bank,496.43,83.69,14.8,1.51,2.6,57.91,India Post Payments Bank Ltd.
+2025-01,14,Indian Overseas Bank,Public sector bank,264.2,92.14,7.55,0.31,0.74,97,Indian Overseas Bank
+2025-01,15,Federal Bank,Private sector bank,250.01,91.29,8.47,0.24,0.5,99.71,Federal Bank Ltd.
+2025-01,16,Central Bank of India,Public sector bank,246.28,85.69,13.46,0.85,1.18,75.51,Central Bank of India
+2025-01,17,UCO Bank,Public sector bank,231.83,90.85,8.99,0.16,0.8,89.97,UCO Bank
+2025-01,18,Bank of Maharashtra,Public sector bank,194.89,92.3,7.61,0.09,0.56,89.99,Bank of Maharashtra
+2025-01,19,IndusInd Bank,Private sector bank,191.69,87.62,12.19,0.19,0.75,76.62,Indusind Bank Ltd.
+2025-01,20,IDBI Bank,Private sector bank,188.22,92.26,7.49,0.25,0.6,89.76,IDBI Bank Ltd.
+2025-01,21,Fino Payments Bank,Payments bank,185.4,91.8,8.05,0.14,0.75,92.17,Fino Payments Bank Ltd.
+2025-01,22,Yes Bank,Private sector bank,168.5,84.22,15.59,0.19,0.51,56.27,Yes Bank Ltd.
+2025-01,23,Karnataka Bank,Private sector bank,136.62,90.2,9.67,0.14,0.4,74.39,Karnataka Bank
+2025-01,24,IDFC Bank,Private sector bank,104.47,90.66,9.31,0.03,0.26,95.79,IDFC Bank Ltd.
+2025-01,25,Karur Vysya Bank,Private sector bank,84.1,92.02,7.64,0.34,0.26,72.72,Karur Vysya Bank
+2025-01,26,Jammu and Kashmir Bank,Private sector bank,82.35,93.48,6.31,0.21,0.39,81.26,The Jammu & Kashmir Bank Limited
+2025-01,27,Tri O Tech Solutions Private,Other,78.71,100,0,0,,0,Tri O Tech Solutions Private Limited
+2025-01,28,Bandhan Bank,Private sector bank,78.53,92.71,5.28,2.01,0.42,89,Bandhan Bank limited
+2025-01,29,AU Small Finance Bank,Small finance bank,69.84,86.6,12.25,1.15,0.48,60.62,AU Small Finance Bank
+2025-01,30,South Indian Bank,Private sector bank,67.76,94.1,5.64,0.26,0.16,86.88,The South Indian Bank Limited
+2025-01,31,Punjab and Sind Bank,Public sector bank,50.26,90.33,9.39,0.28,0.23,88.46,Punjab and Sind Bank
+2025-01,32,City Union Bank,Private sector bank,49.76,91.73,8.11,0.16,0.1,97.37,City Union Bank
+2025-01,33,Ujjivan Small Finance Bank,Small finance bank,49.3,94.68,4.95,0.38,0.17,88.78,Ujjivan Small Finance Bank Limited
+2025-01,34,Tamilnad Mercantile Bank,Private sector bank,47.41,91.51,8.31,0.18,0.1,85.73,Tamilnad Mercantile Bank Limited
+2025-01,35,Kerala Gramin Bank,Regional rural bank,41.85,91.6,7.39,1.01,0.23,68.36,Kerala Gramin Bank
+2025-01,36,Jio Payments Bank,Payments bank,38.84,86.01,12.36,1.63,0.22,89.24,JIO Payments Bank Ltd
+2025-01,37,Baroda U.P. Bank,Regional rural bank,35.83,90.54,6.23,3.23,0.44,32.52,Baroda U.P. Bank
+2025-01,38,Karnataka Gramin Bank,Regional rural bank,33.43,86.15,9.39,4.46,0.52,72.43,Karnataka Gramin Bank
+2025-01,39,Rajasthan Marudhara Gramin Bank,Regional rural bank,31.82,81.68,12.9,5.43,0.51,29.98,Rajasthan Marudhara Gramin Bank
+2025-01,40,Maharashtra Gramin Bank,Regional rural bank,31.62,86.2,12.11,1.69,0.12,69.86,Maharashtra Gramin Bank
+2025-01,41,Equitas Small Finance Bank,Small finance bank,31.07,90.38,9.51,0.1,0.09,98.66,Equitas Small Finance Bank
+2025-01,42,DBS Bank India,Foreign bank,30.85,92.01,7.92,0.07,0.08,96.1,DBS Bank India Limited
+2025-01,43,ESAF Small Finance Bank,Small finance bank,30.15,95.22,4.46,0.31,0.09,96.73,ESAF Small Finance Bank Ltd
+2025-01,44,RBL Bank,Private sector bank,29.51,91.9,7.73,0.37,0.1,66.25,RBL Bank Ltd.
+2025-01,45,NSDL Payments Bank,Payments bank,29.28,74.94,20.06,5,0.47,34.88,NSDL Payments Bank Limited
+2025-01,46,Saraswat Co-operative Bank,Co-operative bank,28.32,93.24,6.42,0.34,0.1,67.53,Saraswat Co-operative Bank
+2025-01,47,Standard Chartered Bank,Foreign bank,26.87,95.22,4.22,0.56,0.06,82.54,Standard Chartered Bank
+2025-01,48,Telangana Grameena Bank,Regional rural bank,26.64,79.06,15.81,5.13,0.58,41.27,Telangana Grameena Bank
+2025-01,49,Andhra Pragathi Grameena Bank,Regional rural bank,25.58,76.03,11.9,12.07,0.98,30.56,Andhra Pragathi Grameena Bank
+2025-01,50,Sarva Haryana Gramin Bank,Regional rural bank,21.26,94.63,4.63,0.73,0.12,69.44,Sarva Haryana Gramin Bank
+2025-02,1,State Bank of India,Public sector bank,4400.89,92.13,7.53,0.34,12.56,94.16,State Bank of India
+2025-02,2,HDFC Bank,Private sector bank,1335.84,93.74,6.2,0.06,3.56,98.71,HDFC Bank Ltd.
+2025-02,3,Bank of Baroda,Public sector bank,1107.47,90.78,9.16,0.06,2.98,94.41,Bank of Baroda
+2025-02,4,Union Bank of India,Public sector bank,1035.24,91.72,8.05,0.22,2.9,89.12,Union Bank of India
+2025-02,5,Punjab National Bank,Public sector bank,925.01,89.74,10.12,0.14,2.77,96.09,Punjab National Bank
+2025-02,6,Kotak Mahindra Bank,Private sector bank,838.1,89.58,10.23,0.19,2.07,2.75,Kotak Mahindra Bank
+2025-02,7,Canara Bank,Public sector bank,799.21,90.86,8.7,0.44,2.65,77.52,Canara Bank
+2025-02,8,Axis Bank,Private sector bank,774.8,93.21,6.78,0.02,1.61,97.96,Axis Bank Ltd.
+2025-02,9,ICICI Bank,Private sector bank,646.14,94.86,5.08,0.06,1.29,92.36,ICICI Bank Ltd.
+2025-02,10,Bank of India,Public sector bank,524.43,92,7.17,0.83,2.6,63.53,Bank Of India
+2025-02,11,Indian Bank,Public sector bank,517.21,91.87,8.08,0.05,1.27,93.38,Indian Bank
+2025-02,12,Airtel Payments Bank,Payments bank,494.58,79.75,17.84,2.41,2.16,82.8,Airtel Payments Bank Limited
+2025-02,13,India Post Payments Bank,Payments bank,488.27,84.83,14.04,1.13,1.76,85.35,India Post Payments Bank Ltd.
+2025-02,14,Indian Overseas Bank,Public sector bank,257.53,91.88,7.93,0.19,0.67,97.18,Indian Overseas Bank
+2025-02,15,Central Bank of India,Public sector bank,234.96,85.99,13.49,0.52,0.85,92.18,Central Bank of India
+2025-02,16,Federal Bank,Private sector bank,234.23,91.54,8.32,0.14,0.48,97.98,Federal Bank Ltd.
+2025-02,17,UCO Bank,Public sector bank,222.51,90.4,9.22,0.38,0.79,83.8,UCO Bank
+2025-02,18,Bank of Maharashtra,Public sector bank,183.07,92.04,7.47,0.5,0.71,62.29,Bank of Maharashtra
+2025-02,19,Fino Payments Bank,Payments bank,182.03,89.88,9.89,0.22,0.82,83.43,Fino Payments Bank Ltd.
+2025-02,20,IndusInd Bank,Private sector bank,180.68,87.51,12.12,0.37,0.81,61.52,Indusind Bank Ltd.
+2025-02,21,IDBI Bank,Private sector bank,177.38,92.32,7.34,0.34,0.62,87.66,IDBI Bank Ltd.
+2025-02,22,Yes Bank,Private sector bank,150.13,86.99,12.77,0.23,0.48,54.37,Yes Bank Ltd.
+2025-02,23,Karnataka Bank,Private sector bank,127.01,90.88,8.65,0.47,0.47,62.11,Karnataka Bank
+2025-02,24,IDFC Bank,Private sector bank,99.48,90.73,9.24,0.02,0.23,95.9,IDFC Bank Ltd.
+2025-02,25,Karur Vysya Bank,Private sector bank,80.65,91.79,7.87,0.34,0.23,78.72,Karur Vysya Bank
+2025-02,26,Jammu and Kashmir Bank,Private sector bank,80.46,91.31,6.33,2.36,0.96,27.81,The Jammu & Kashmir Bank Limited
+2025-02,27,Tri O Tech Solutions Private,Other,76.79,100,0,0,,0,Tri O Tech Solutions Private Limited
+2025-02,28,Bandhan Bank,Private sector bank,74.75,92.93,5.02,2.05,0.65,88.71,Bandhan Bank limited
+2025-02,29,AU Small Finance Bank,Small finance bank,67.04,86.79,12.78,0.43,0.28,74.62,AU Small Finance Bank
+2025-02,30,South Indian Bank,Private sector bank,63.83,93.57,5.83,0.6,0.12,96.99,The South Indian Bank Limited
+2025-02,31,Punjab and Sind Bank,Public sector bank,48.34,89.73,9.68,0.59,0.25,75.45,Punjab and Sind Bank
+2025-02,32,City Union Bank,Private sector bank,48.24,91.53,8.33,0.13,0.09,96.4,City Union Bank
+2025-02,33,Ujjivan Small Finance Bank,Small finance bank,46.36,94.56,5.35,0.1,0.15,88.76,Ujjivan Small Finance Bank Limited
+2025-02,34,Tamilnad Mercantile Bank,Private sector bank,45.82,91.37,8.13,0.5,0.14,64.88,Tamilnad Mercantile Bank Limited
+2025-02,35,Kerala Gramin Bank,Regional rural bank,39.96,92.08,7.29,0.63,0.15,88.95,Kerala Gramin Bank
+2025-02,36,Jio Payments Bank,Payments bank,39.6,86.44,12.94,0.62,0.21,80,JIO Payments Bank Ltd
+2025-02,37,Baroda U.P. Bank,Regional rural bank,35.45,92.12,6.03,1.84,0.31,41.58,Baroda U.P. Bank
+2025-02,38,Telangana Grameena Bank,Regional rural bank,31.21,83.85,12.35,3.81,0.6,26.67,Telangana Grameena Bank
+2025-02,39,Karnataka Gramin Bank,Regional rural bank,31.05,88.53,10.15,1.32,0.21,87.74,Karnataka Gramin Bank
+2025-02,40,NSDL Payments Bank,Payments bank,30.8,68.39,15.91,15.71,1.47,8.99,NSDL Payments Bank Limited
+2025-02,41,Rajasthan Marudhara Gramin Bank,Regional rural bank,30.74,80.12,14.29,5.59,0.63,18.91,Rajasthan Marudhara Gramin Bank
+2025-02,42,Maharashtra Gramin Bank,Regional rural bank,30.5,86.01,11.99,2.01,0.15,53.25,Maharashtra Gramin Bank
+2025-02,43,ESAF Small Finance Bank,Small finance bank,28.79,94.28,4.15,1.57,0.18,91.31,ESAF Small Finance Bank Ltd
+2025-02,44,DBS Bank India,Foreign bank,28.75,92.2,7.75,0.05,0.07,93.35,DBS Bank India Limited
+2025-02,45,RBL Bank,Private sector bank,28.55,91.46,7.75,0.79,0.09,66.2,RBL Bank Ltd.
+2025-02,46,Equitas Small Finance Bank,Small finance bank,28.49,89.74,9.72,0.54,0.1,71.53,Equitas Small Finance Bank
+2025-02,47,Saraswat Co-operative Bank,Co-operative bank,26.38,93.24,6.16,0.61,0.1,55.99,Saraswat Co-operative Bank
+2025-02,48,Standard Chartered Bank,Foreign bank,25.11,95.66,4.29,0.05,0.05,91.57,Standard Chartered Bank
+2025-02,49,Andhra Pragathi Grameena Bank,Regional rural bank,23.7,83.93,12.53,3.53,0.43,79.17,Andhra Pragathi Grameena Bank
+2025-02,50,Sarva Haryana Gramin Bank,Regional rural bank,20.73,92.58,4.52,2.9,0.2,46.38,Sarva Haryana Gramin Bank
+2025-03,1,State Bank of India,Public sector bank,4956.07,92.01,7.09,0.9,20.26,86.3,State Bank of India
+2025-03,2,HDFC Bank,Private sector bank,1513.14,93.98,6,0.02,4.92,97.21,HDFC Bank Ltd.
+2025-03,3,Bank of Baroda,Public sector bank,1270.6,89.47,10.5,0.03,3.86,95.32,Bank of Baroda
+2025-03,4,Union Bank of India,Public sector bank,1173.28,91.58,8.36,0.06,3.51,89.97,Union Bank of India
+2025-03,5,Punjab National Bank,Public sector bank,1043.06,90.22,9.45,0.33,3.83,91.3,Punjab National Bank
+2025-03,6,Kotak Mahindra Bank,Private sector bank,938.6,89.78,10.19,0.02,2.42,0.94,Kotak Mahindra Bank
+2025-03,7,Canara Bank,Public sector bank,901.11,91.83,8.04,0.13,2.7,87.81,Canara Bank
+2025-03,8,Axis Bank,Private sector bank,883.53,93.52,6.45,0.03,2.25,84.45,Axis Bank Ltd.
+2025-03,9,ICICI Bank,Private sector bank,730.29,95.15,4.72,0.13,1.83,91.05,ICICI Bank Ltd.
+2025-03,10,Bank of India,Public sector bank,595.31,92.34,7.08,0.58,2.67,73.07,Bank Of India
+2025-03,11,Indian Bank,Public sector bank,589.5,91.56,8.21,0.23,1.97,75.66,Indian Bank
+2025-03,12,India Post Payments Bank,Payments bank,570.54,86.13,13.54,0.33,2.31,89.05,India Post Payments Bank Limited
+2025-03,13,Airtel Payments Bank,Payments bank,569.69,84.31,15.38,0.31,2.52,88.84,Airtel Payments Bank Limited
+2025-03,14,Indian Overseas Bank,Public sector bank,292.32,91.93,7.67,0.4,1.06,91.87,Indian Overseas Bank
+2025-03,15,Central Bank of India,Public sector bank,266.98,86.15,13.55,0.3,0.94,94.79,Central Bank of India
+2025-03,16,Federal Bank,Private sector bank,256.34,91.49,8.46,0.05,0.57,98.07,Federal Bank Ltd.
+2025-03,17,UCO Bank,Public sector bank,254.76,89.86,10.05,0.09,0.96,89.31,UCO Bank
+2025-03,18,Fino Payments Bank,Payments bank,214.85,87.62,12.18,0.21,1.2,72.33,Fino Payments Bank Ltd.
+2025-03,19,Bank of Maharashtra,Public sector bank,208.61,92.52,7.31,0.17,0.81,69.23,Bank of Maharashtra
+2025-03,20,IndusInd Bank,Private sector bank,203.78,87.95,12.02,0.03,0.74,81.22,Indusind Bank Ltd.
+2025-03,21,IDBI Bank,Private sector bank,200.78,92.76,7.23,0.01,0.6,95.1,IDBI Bank Ltd.
+2025-03,22,Yes Bank,Private sector bank,167.37,88.24,11.65,0.11,0.46,69.33,Yes Bank Ltd.
+2025-03,23,Karnataka Bank,Private sector bank,144.19,90.64,8.75,0.61,0.7,59.68,Karnataka Bank
+2025-03,24,IDFC Bank,Private sector bank,112.68,91.2,8.8,0,0.29,91.84,IDFC Bank Ltd.
+2025-03,25,Karur Vysya Bank,Private sector bank,90.86,91.97,7.76,0.27,0.27,82.68,Karur Vysya Bank
+2025-03,26,Tri O Tech Solutions Private,Other,89.61,100,0,0,,0,Tri O Tech Solutions Private Limited
+2025-03,27,Jammu and Kashmir Bank,Private sector bank,88.86,92.45,6.41,1.14,0.99,32.27,The Jammu & Kashmir Bank Limited
+2025-03,28,Bandhan Bank,Private sector bank,82.99,92.36,5.16,2.48,0.79,67.08,Bandhan Bank limited
+2025-03,29,AU Small Finance Bank,Small finance bank,75.73,87.32,12.67,0,0.29,83.57,AU Small Finance Bank
+2025-03,30,South Indian Bank,Private sector bank,70.22,93.88,6.04,0.08,0.17,90.63,The South Indian Bank Limited
+2025-03,31,Punjab and Sind Bank,Public sector bank,55.66,89.85,9.52,0.63,0.35,71.58,Punjab and Sind Bank
+2025-03,32,City Union Bank,Private sector bank,54.12,90.75,9.13,0.12,0.12,97.17,City Union Bank
+2025-03,33,Ujjivan Small Finance Bank,Small finance bank,53.09,93.11,6.29,0.6,0.25,69.05,Ujjivan Small Finance Bank Limited
+2025-03,34,Tamilnad Mercantile Bank,Private sector bank,51.92,91.34,8.14,0.52,0.19,63.01,Tamilnad Mercantile Bank Limited
+2025-03,35,Jio Payments Bank,Payments bank,48.73,78.72,14.05,7.23,0.83,48.37,JIO Payments Bank Ltd
+2025-03,36,Kerala Gramin Bank,Regional rural bank,43.54,91.33,7.35,1.32,0.34,62.35,Kerala Gramin Bank
+2025-03,37,Baroda U.P. Bank,Regional rural bank,43.22,90.27,7.22,2.51,0.38,44.46,Baroda U.P. Bank
+2025-03,38,Telangana Grameena Bank,Regional rural bank,37.03,83.67,12.91,3.42,0.45,40.45,Telangana Grameena Bank
+2025-03,39,Karnataka Gramin Bank,Regional rural bank,36,88.58,10.27,1.16,0.27,82.93,Karnataka Gramin Bank
+2025-03,40,Maharashtra Gramin Bank,Regional rural bank,35.59,86.14,12.37,1.5,0.17,60.21,Maharashtra Gramin Bank
+2025-03,41,RBL Bank,Private sector bank,34.99,92.49,6.98,0.53,0.12,66.84,RBL Bank Ltd.
+2025-03,42,NSDL Payments Bank,Payments bank,34.89,69.2,19.22,11.58,1.07,16.58,NSDL Payments Bank Limited
+2025-03,43,Rajasthan Marudhara Gramin Bank,Regional rural bank,34.54,80.78,17.51,1.71,0.32,60.34,Rajasthan Marudhara Gramin Bank
+2025-03,44,DBS Bank India,Foreign bank,32.09,91.95,8.04,0.01,0.09,94.35,DBS Bank India Limited
+2025-03,45,ESAF Small Finance Bank,Small finance bank,31.85,91.5,4.25,4.26,0.36,51.6,ESAF Small Finance Bank Ltd
+2025-03,46,Equitas Small Finance Bank,Small finance bank,31.5,90.2,9.43,0.37,0.1,89.49,Equitas Small Finance Bank
+2025-03,47,Saraswat Co-operative Bank,Co-operative bank,29.58,93.49,6.01,0.5,0.1,66.23,Saraswat Co-operative Bank
+2025-03,48,Andhra Pragathi Grameena Bank,Regional rural bank,28.26,83.93,12.16,3.91,0.59,82.53,Andhra Pragathi Grameena Bank
+2025-03,49,Standard Chartered Bank,Foreign bank,27.87,95.83,4.14,0.03,0.06,91.92,Standard Chartered Bank
+2025-03,50,Sarva Haryana Gramin Bank,Regional rural bank,23.93,93.63,4.59,1.77,0.21,51.59,Sarva Haryana Gramin Bank
+2025-04,1,State Bank of India,Public sector bank,4850.52,91.83,7.42,0.75,14.48,93.18,State Bank of India
+2025-04,2,HDFC Bank,Private sector bank,1471.2,94.26,5.74,0,5.69,95.45,HDFC Bank Ltd.
+2025-04,3,Bank of Baroda,Public sector bank,1243.19,89.74,10.25,0.01,3.92,93.7,Bank of Baroda
+2025-04,4,Union Bank of India,Public sector bank,1139.95,91.34,8.18,0.47,4.32,68.02,Union Bank of India
+2025-04,5,Punjab National Bank,Public sector bank,1033.6,90.9,8.74,0.36,4.15,87.03,Punjab National Bank
+2025-04,6,Kotak Mahindra Bank,Private sector bank,917.25,90.42,9.58,0,2.27,1.2,Kotak Mahindra Bank
+2025-04,7,Canara Bank,Public sector bank,876.59,91.88,7.97,0.14,3.12,78.87,Canara Bank
+2025-04,8,Axis Bank,Private sector bank,837.82,93.69,6.3,0.01,1.93,93.94,Axis Bank Ltd.
+2025-04,9,ICICI Bank,Private sector bank,697.48,95.29,4.68,0.03,1.59,91.28,ICICI Bank Ltd.
+2025-04,10,Indian Bank,Public sector bank,581.43,91.5,8.5,0,1.57,89.24,Indian Bank
+2025-04,11,Bank of India,Public sector bank,578.05,91.29,7.79,0.92,3.05,62.65,Bank Of India
+2025-04,12,Airtel Payments Bank,Payments bank,567.67,83.13,16.41,0.46,2.57,83.11,Airtel Payments Bank Limited
+2025-04,13,India Post Payments Bank,Payments bank,554.68,86.07,13.73,0.21,2.35,82.42,India Post Payments Bank Limited
+2025-04,14,Indian Overseas Bank,Public sector bank,288.12,92.05,7.73,0.22,0.88,94.06,Indian Overseas Bank
+2025-04,15,Central Bank of India,Public sector bank,260.39,85.82,13.54,0.64,1.04,82.21,Central Bank of India
+2025-04,16,UCO Bank,Public sector bank,252.89,89.27,10.4,0.33,1,83.06,UCO Bank
+2025-04,17,Federal Bank,Private sector bank,245.91,91.5,8.49,0,0.54,95.94,Federal Bank Ltd.
+2025-04,18,Fino Payments Bank,Payments bank,209.14,86.54,13.35,0.1,1.03,74.62,Fino Payments Bank Ltd.
+2025-04,19,Bank of Maharashtra,Public sector bank,205.33,92.15,7.8,0.05,0.64,84.29,Bank of Maharashtra
+2025-04,20,IndusInd Bank,Private sector bank,199.26,88.17,11.74,0.1,0.73,81.98,Indusind Bank Ltd.
+2025-04,21,IDBI Bank,Private sector bank,195.97,92.72,7.12,0.15,0.71,84.92,IDBI Bank Ltd.
+2025-04,22,Yes Bank,Private sector bank,168.8,89.21,10.76,0.03,0.35,83.34,Yes Bank Ltd.
+2025-04,23,Karnataka Bank,Private sector bank,137.3,89.51,9.22,1.27,1,40.28,Karnataka Bank
+2025-04,24,IDFC Bank,Private sector bank,111.75,91.64,8.35,0.01,0.3,86.21,IDFC Bank Ltd.
+2025-04,25,Tri O Tech Solutions Private,Other,99.59,100,0,0,,0,Tri O Tech Solutions Private Limited
+2025-04,26,Jammu and Kashmir Bank,Private sector bank,94.27,92.37,6.58,1.05,0.94,26.83,The Jammu & Kashmir Bank Limited
+2025-04,27,Karur Vysya Bank,Private sector bank,87.89,92.36,7.44,0.2,0.31,75.96,Karur Vysya Bank
+2025-04,28,Bandhan Bank,Private sector bank,82.44,93.75,5.62,0.64,0.42,85.31,Bandhan Bank limited
+2025-04,29,AU Small Finance Bank,Small finance bank,73.95,87.39,12.34,0.27,0.34,71.56,AU Small Finance Bank
+2025-04,30,South Indian Bank,Private sector bank,66.92,94.08,5.91,0.01,0.27,79.98,The South Indian Bank Limited
+2025-04,31,Punjab and Sind Bank,Public sector bank,54.5,90.17,9.36,0.47,0.29,80.9,Punjab and Sind Bank
+2025-04,32,City Union Bank,Private sector bank,52.19,90.55,9.18,0.27,0.13,91.66,City Union Bank
+2025-04,33,Ujjivan Small Finance Bank,Small finance bank,51.6,91.96,7.09,0.94,0.32,52.76,Ujjivan Small Finance Bank Limited
+2025-04,34,Tamilnad Mercantile Bank,Private sector bank,50.57,91.59,8.27,0.14,0.23,56.26,Tamilnad Mercantile Bank Limited
+2025-04,35,Jio Payments Bank,Payments bank,49.43,79.3,20.13,0.58,0.36,79.43,JIO Payments Bank Ltd
+2025-04,36,Baroda U.P. Bank,Regional rural bank,43.04,91.8,6.8,1.4,0.37,45.96,Baroda U.P. Bank
+2025-04,37,Kerala Gramin Bank,Regional rural bank,41.93,91.12,7.68,1.2,0.28,70.1,Kerala Gramin Bank
+2025-04,38,RBL Bank,Private sector bank,36.09,92.76,6.8,0.45,0.14,75.67,RBL Bank Ltd.
+2025-04,39,Telangana Grameena Bank,Regional rural bank,36.07,85.88,12.91,1.21,0.32,64.78,Telangana Grameena Bank
+2025-04,40,Maharashtra Gramin Bank,Regional rural bank,35.66,84.44,12.84,2.73,0.26,56.69,Maharashtra Gramin Bank
+2025-04,41,Karnataka Gramin Bank,Regional rural bank,34.52,86.08,11.12,2.8,0.51,63.66,Karnataka Gramin Bank
+2025-04,42,Rajasthan Marudhara Gramin Bank,Regional rural bank,33.47,82.68,17.01,0.31,0.19,81.33,Rajasthan Marudhara Gramin Bank
+2025-04,43,NSDL Payments Bank,Payments bank,33.14,78.01,20.66,1.32,0.24,68.58,NSDL Payments Bank Limited
+2025-04,44,DBS Bank India,Foreign bank,31.44,91.81,8.18,0.01,0.09,88.92,DBS Bank India Limited
+2025-04,45,ESAF Small Finance Bank,Small finance bank,30.46,94.78,5.17,0.05,0.11,89.71,ESAF Small Finance Bank Ltd
+2025-04,46,Equitas Small Finance Bank,Small finance bank,30.39,90.12,9.44,0.44,0.1,82.35,Equitas Small Finance Bank
+2025-04,47,Saraswat Co-operative Bank,Co-operative bank,28.81,94.13,5.86,0,0.07,89.93,Saraswat Co-operative Bank
+2025-04,48,Andhra Pragathi Grameena Bank,Regional rural bank,28.12,82.07,12.71,5.22,0.64,50.54,Andhra Pragathi Grameena Bank
+2025-04,49,Standard Chartered Bank,Foreign bank,27.01,94.52,4.5,0.97,0.1,53,Standard Chartered Bank
+2025-04,50,Sarva Haryana Gramin Bank,Regional rural bank,23.95,93.23,5.04,1.73,0.24,65.23,Sarva Haryana Gramin Bank
+2025-05,1,State Bank of India,Public sector bank,4972.91,93.87,5.88,0.25,12.1,95.08,State Bank of India
+2025-05,2,HDFC Bank,Private sector bank,1512.37,95.02,4.86,0.12,2.28,99.93,HDFC Bank Ltd.
+2025-05,3,Bank of Baroda,Public sector bank,1262.84,91.27,8.64,0.09,2.65,98.59,Bank of Baroda
+2025-05,4,Union Bank of India,Public sector bank,1168.19,93.2,6.72,0.09,2.44,94.06,Union Bank of India
+2025-05,5,Punjab National Bank,Public sector bank,1068.01,92.6,7.2,0.2,2.57,96.74,Punjab National Bank
+2025-05,6,Kotak Mahindra Bank,Private sector bank,927.5,92.4,7.51,0.09,1.84,61.98,Kotak Mahindra Bank
+2025-05,7,Canara Bank,Public sector bank,903.21,93.09,6.84,0.07,1.87,89.9,Canara Bank
+2025-05,8,Axis Bank,Private sector bank,852.6,94.85,5.15,0,1.38,99.76,Axis Bank Ltd.
+2025-05,9,ICICI Bank,Private sector bank,713.35,96.15,3.84,0.01,1.01,98.36,ICICI Bank Ltd.
+2025-05,10,Indian Bank,Public sector bank,593.72,92.95,6.74,0.31,1.21,90.4,Indian Bank
+2025-05,11,Bank of India,Public sector bank,587.21,92.56,6.44,0.99,2.86,53.96,Bank Of India
+2025-05,12,India Post Payments Bank,Payments bank,576.1,89.08,10.71,0.21,1.72,92.44,India Post Payments Bank Limited
+2025-05,13,Airtel Payments Bank,Payments bank,573.79,86.66,12.92,0.42,2.11,91.48,Airtel Payments Bank Limited
+2025-05,14,Indian Overseas Bank,Public sector bank,298.9,92.95,6.75,0.3,0.66,96.66,Indian Overseas Bank
+2025-05,15,Central Bank of India,Public sector bank,265.24,88.88,10.6,0.52,0.85,92.13,Central Bank of India
+2025-05,16,UCO Bank,Public sector bank,259.36,91.65,8.2,0.15,0.66,89.51,UCO Bank
+2025-05,17,Federal Bank,Private sector bank,251.18,93.02,6.87,0.11,0.4,98.36,Federal Bank Ltd.
+2025-05,18,Fino Payments Bank,Payments bank,213.85,88.43,11.33,0.23,0.81,72.7,Fino Payments Bank Ltd.
+2025-05,19,Bank of Maharashtra,Public sector bank,204.66,93.47,6.36,0.18,0.58,74.16,Bank of Maharashtra
+2025-05,20,IndusInd Bank,Private sector bank,203.19,90.35,9.48,0.16,0.61,74.39,Indusind Bank Ltd.
+2025-05,21,IDBI Bank,Private sector bank,199.11,93.43,6.1,0.47,0.72,85.19,IDBI Bank Ltd.
+2025-05,22,Yes Bank,Private sector bank,175.35,92.04,7.87,0.09,0.26,78.73,Yes Bank Ltd.
+2025-05,23,Karnataka Bank,Private sector bank,140.77,92.33,7.45,0.21,0.34,81.09,Karnataka Bank
+2025-05,24,IDFC Bank,Private sector bank,113.06,93.44,6.51,0.05,0.22,90.55,IDFC Bank Ltd.
+2025-05,25,Tri O Tech Solutions Private,Other,110.06,100,0,0,,0,Tri O Tech Solutions Private Limited
+2025-05,26,Jammu and Kashmir Bank,Private sector bank,96.68,92.37,6.45,1.18,0.7,38.44,The Jammu & Kashmir Bank Limited
+2025-05,27,Karur Vysya Bank,Private sector bank,90.61,93.23,6.62,0.14,0.19,88.09,Karur Vysya Bank
+2025-05,28,Bandhan Bank,Private sector bank,86.69,94.47,5.29,0.24,0.28,92.82,Bandhan Bank limited
+2025-05,29,AU Small Finance Bank,Small finance bank,73.85,90.28,9.43,0.29,0.2,89.87,AU Small Finance Bank
+2025-05,30,South Indian Bank,Private sector bank,69.84,94.78,5.11,0.11,0.1,98.07,The South Indian Bank Limited
+2025-05,31,Punjab and Sind Bank,Public sector bank,56.71,91.83,7.64,0.53,0.28,79.08,Punjab and Sind Bank
+2025-05,32,City Union Bank,Private sector bank,53.56,92.11,7.72,0.17,0.09,99.07,City Union Bank
+2025-05,33,Ujjivan Small Finance Bank,Small finance bank,52.91,93.19,6.62,0.19,0.13,91.42,Ujjivan Small Finance Bank Limited
+2025-05,34,Tamilnad Mercantile Bank,Private sector bank,52.51,92.78,7.05,0.17,0.09,92.46,Tamilnad Mercantile Bank Limited
+2025-05,35,Jio Payments Bank,Payments bank,52.13,83.89,15.36,0.74,0.31,86.75,JIO Payments Bank Ltd
+2025-05,36,Baroda U.P. Bank,Regional rural bank,45.69,91.48,6.48,2.04,0.39,35.16,Baroda U.P. Bank
+2025-05,37,Kerala Gramin Bank,Regional rural bank,44.18,91.81,7.17,1.02,0.32,68.37,Kerala Gramin Bank
+2025-05,38,Telangana Grameena Bank,Regional rural bank,37.79,88.89,10.41,0.7,0.23,72.72,Telangana Grameena Bank
+2025-05,39,RBL Bank,Private sector bank,35.46,93.76,5.57,0.67,0.1,61.82,RBL Bank Ltd.
+2025-05,40,Maharashtra Gramin Bank,Regional rural bank,35.09,86.13,12.35,1.52,0.18,62.95,Maharashtra Gramin Bank
+2025-05,41,NSDL Payments Bank,Payments bank,35.02,84.06,15.48,0.45,0.17,77.48,NSDL Payments Bank Limited
+2025-05,42,Karnataka Gramin Bank,Regional rural bank,34.59,89.38,9.26,1.36,0.32,52.34,Karnataka Gramin Bank
+2025-05,43,Rajasthan Marudhara Gramin Bank,Regional rural bank,32.88,86.88,12.5,0.62,0.18,33.49,Rajasthan Marudhara Gramin Bank
+2025-05,44,ESAF Small Finance Bank,Small finance bank,32.02,95.76,4.06,0.19,0.07,92.8,ESAF Small Finance Bank Ltd
+2025-05,45,DBS Bank India,Foreign bank,31.69,93.36,6.53,0.12,0.06,94.01,DBS Bank India Limited
+2025-05,46,Equitas Small Finance Bank,Small finance bank,30.47,91.32,8.47,0.21,0.07,98.98,Equitas Small Finance Bank
+2025-05,47,Saraswat Co-operative Bank,Co-operative bank,28.72,95.09,4.88,0.04,0.05,99.03,Saraswat Co-operative Bank
+2025-05,48,Andhra Pragathi Grameena Bank,Regional rural bank,28.62,84.84,12.31,2.85,0.18,38.41,Andhra Pragathi Grameena Bank
+2025-05,49,Standard Chartered Bank,Foreign bank,28.24,95.89,3.67,0.43,0.08,43.42,Standard Chartered Bank
+2025-05,50,Sarva Haryana Gramin Bank,Regional rural bank,26.07,90.17,6.96,2.87,0.28,43.62,Sarva Haryana Gramin Bank
+2025-06,1,State Bank of India,Public sector bank,4917.29,93.64,5.82,0.54,12.9,98.27,State Bank of India
+2025-06,2,HDFC Bank,Private sector bank,1472.04,95.3,4.62,0.08,1.8,99.45,HDFC Bank Ltd.
+2025-06,3,Bank of Baroda,Public sector bank,1239.11,91.09,8.88,0.03,3.01,98.54,Bank of Baroda
+2025-06,4,Union Bank of India,Public sector bank,1144.76,92.95,6.94,0.11,2.71,88.94,Union Bank of India
+2025-06,5,Punjab National Bank,Public sector bank,1053,92.38,7.59,0.02,2.67,99.01,Punjab National Bank
+2025-06,6,Kotak Mahindra Bank,Private sector bank,906.5,92.48,7.49,0.04,1.92,97.08,Kotak Mahindra Bank
+2025-06,7,Canara Bank,Public sector bank,889.37,92.85,6.83,0.32,2.61,67.38,Canara Bank
+2025-06,8,Axis Bank,Private sector bank,834.65,94.52,5.12,0.36,2.15,69.54,Axis Bank Ltd.
+2025-06,9,ICICI Bank,Private sector bank,696.88,96.24,3.74,0.03,1.15,96.02,ICICI Bank Ltd.
+2025-06,10,Indian Bank,Public sector bank,586.64,93.23,6.69,0.08,1.15,97.62,Indian Bank
+2025-06,11,India Post Payments Bank,Payments bank,580.38,88.95,10.65,0.41,2.15,84.83,India Post Payments Bank Limited
+2025-06,12,Bank of India,Public sector bank,570.58,92.87,5.83,1.3,3.53,45.85,Bank Of India
+2025-06,13,Airtel Payments Bank,Payments bank,569.33,87.08,12.52,0.4,2.02,94.49,Airtel Payments Bank Limited
+2025-06,14,Indian Overseas Bank,Public sector bank,298.47,92.76,6.78,0.45,0.72,97.39,Indian Overseas Bank
+2025-06,15,Central Bank of India,Public sector bank,265.57,91.64,7.94,0.42,0.97,87,Central Bank of India
+2025-06,16,UCO Bank,Public sector bank,254.42,91.81,7.78,0.41,0.95,84.51,UCO Bank
+2025-06,17,Federal Bank,Private sector bank,242.1,93.38,6.6,0.02,0.42,95.94,Federal Bank Ltd.
+2025-06,18,Fino Payments Bank,Payments bank,209.27,87.38,11.74,0.88,0.9,77.08,Fino Payments Bank Ltd.
+2025-06,19,Bank of Maharashtra,Public sector bank,200.61,93.59,6.38,0.03,0.46,96.05,Bank of Maharashtra
+2025-06,20,IndusInd Bank,Private sector bank,196.57,89.94,9.41,0.64,0.93,51.63,Indusind Bank Ltd.
+2025-06,21,IDBI Bank,Private sector bank,193.91,93.65,6.08,0.27,0.53,84.41,IDBI Bank Ltd.
+2025-06,22,Yes Bank,Private sector bank,180.35,92.55,7.37,0.08,0.25,85.72,Yes Bank Ltd.
+2025-06,23,Karnataka Bank,Private sector bank,138.5,92.41,7.34,0.25,0.35,77.32,Karnataka Bank
+2025-06,24,Tri O Tech Solutions Private,Other,112.44,100,0,0,,0,Tri O Tech Solutions Private Limited
+2025-06,25,IDFC Bank,Private sector bank,112.34,93.54,6.32,0.14,0.25,83.8,IDFC Bank Ltd.
+2025-06,26,Jammu and Kashmir Bank,Private sector bank,97.27,93.34,5.92,0.73,0.64,41.11,The Jammu & Kashmir Bank Limited
+2025-06,27,Karur Vysya Bank,Private sector bank,89.99,93.12,6.59,0.29,0.18,92.26,Karur Vysya Bank
+2025-06,28,Bandhan Bank,Private sector bank,84.89,94.23,5.28,0.49,0.29,93.99,Bandhan Bank limited
+2025-06,29,AU Small Finance Bank,Small finance bank,72.91,90.35,9.61,0.04,0.21,92.05,AU Small Finance Bank
+2025-06,30,South Indian Bank,Private sector bank,68.49,94.67,5.13,0.19,0.1,98.73,The South Indian Bank Limited
+2025-06,31,Punjab and Sind Bank,Public sector bank,55.07,91.18,7.76,1.06,0.35,71.82,Punjab and Sind Bank
+2025-06,32,City Union Bank,Private sector bank,52.89,92.2,7.59,0.2,0.08,99.33,City Union Bank
+2025-06,33,Ujjivan Small Finance Bank,Small finance bank,52.39,91.45,8.25,0.3,0.14,87.38,Ujjivan Small Finance Bank Limited
+2025-06,34,Tamilnad Mercantile Bank,Private sector bank,52.32,93.04,6.81,0.15,0.08,72.68,Tamilnad Mercantile Bank Limited
+2025-06,35,Jio Payments Bank,Payments bank,52.13,85.91,13.08,1.01,0.38,92.66,JIO Payments Bank Ltd
+2025-06,36,Baroda U.P. Bank,Regional rural bank,44.19,93.21,5.56,1.23,0.28,53.69,Baroda U.P. Bank
+2025-06,37,Kerala Gramin Bank,Regional rural bank,43.3,91.63,6.78,1.58,0.34,73.04,Kerala Gramin Bank
+2025-06,38,Telangana Grameena Bank,Regional rural bank,41.11,87.07,10.14,2.79,0.28,65.85,Telangana Grameena Bank
+2025-06,39,NSDL Payments Bank,Payments bank,38.69,85.05,14.21,0.74,0.22,77.12,NSDL Payments Bank Limited
+2025-06,40,Karnataka Gramin Bank,Regional rural bank,34.24,88.11,9.33,2.56,0.29,64.6,Karnataka Gramin Bank
+2025-06,41,Maharashtra Gramin Bank,Regional rural bank,34.01,86.29,12.86,0.85,0.14,57.19,Maharashtra Gramin Bank
+2025-06,42,Rajasthan Marudhara Gramin Bank,Regional rural bank,33.3,86.73,11.81,1.47,0.17,73.69,Rajasthan Marudhara Gramin Bank
+2025-06,43,RBL Bank,Private sector bank,32.16,93.89,5.88,0.23,0.07,61.68,RBL Bank Ltd.
+2025-06,44,ESAF Small Finance Bank,Small finance bank,31.54,95.88,4.02,0.1,0.07,94,ESAF Small Finance Bank Ltd
+2025-06,45,DBS Bank India,Foreign bank,30.55,93.29,6.52,0.19,0.07,87.06,DBS Bank India Limited
+2025-06,46,Andhra Pragathi Grameena Bank,Regional rural bank,29.66,83.04,12.7,4.26,0.23,63.9,Andhra Pragathi Grameena Bank
+2025-06,47,Equitas Small Finance Bank,Small finance bank,28.87,91.34,8.66,0,0.07,99.13,Equitas Small Finance Bank
+2025-06,48,Saraswat Co-operative Bank,Co-operative bank,28.21,94.61,5.3,0.08,0.06,89.18,Saraswat Co-operative Bank
+2025-06,49,Sarva Haryana Gramin Bank,Regional rural bank,24.99,94.6,4.55,0.84,0.14,64.95,Sarva Haryana Gramin Bank
+2025-06,50,Standard Chartered Bank,Foreign bank,24.78,95.78,3.88,0.33,0.05,74.66,Standard Chartered Bank
+2025-07,1,State Bank of India,Public sector bank,5214.74,93.22,6.17,0.61,17.16,63.71,State Bank of India
+2025-07,2,HDFC Bank,Private sector bank,1543.98,95.16,4.76,0.08,0.44,99.92,HDFC Bank Ltd.
+2025-07,3,Bank of Baroda,Public sector bank,1328.01,90.7,9.08,0.22,3.73,97.68,Bank of Baroda
+2025-07,4,Union Bank of India,Public sector bank,1200.25,92.81,6.98,0.2,3.44,85.93,Union Bank of India
+2025-07,5,Punjab National Bank,Public sector bank,1106.8,91.41,8.39,0.19,3.55,98.66,Punjab National Bank
+2025-07,6,Kotak Mahindra Bank,Private sector bank,960.38,92.29,7.69,0.02,2.18,97.86,Kotak Mahindra Bank
+2025-07,7,Canara Bank,Public sector bank,942.67,92.65,7.11,0.24,2.84,82.15,Canara Bank
+2025-07,8,Axis Bank,Private sector bank,875.5,94.64,5.33,0.04,1.8,97.82,Axis Bank Ltd.
+2025-07,9,ICICI Bank,Private sector bank,735.99,96.08,3.89,0.02,1.33,97.72,ICICI Bank Ltd.
+2025-07,10,India Post Payments Bank,Payments bank,637.61,88.72,11.16,0.12,2.33,99.38,India Post Payments Bank Limited
+2025-07,11,Indian Bank,Public sector bank,631.57,92.54,7.21,0.25,1.67,87.13,Indian Bank
+2025-07,12,Airtel Payments Bank,Payments bank,615.75,85.84,14.06,0.11,2.35,98.21,Airtel Payments Bank Limited
+2025-07,13,Bank of India,Public sector bank,606.19,91.22,6.34,2.44,3.87,54.97,Bank Of India
+2025-07,14,Indian Overseas Bank,Public sector bank,322.83,91.31,7.92,0.76,1.96,58.1,Indian Overseas Bank
+2025-07,15,Central Bank of India,Public sector bank,292.2,91.16,8.03,0.81,1.41,78.47,Central Bank of India
+2025-07,16,UCO Bank,Public sector bank,273.67,91.41,8.42,0.18,0.91,88.54,UCO Bank
+2025-07,17,Federal Bank,Private sector bank,257.37,93.18,6.71,0.11,0.55,97.09,Federal Bank Ltd.
+2025-07,18,Fino Payments Bank,Payments bank,223,86.83,12.53,0.64,0.93,90.45,Fino Payments Bank Ltd.
+2025-07,19,Bank of Maharashtra,Public sector bank,213.67,93.27,6.6,0.13,0.56,92.76,Bank of Maharashtra
+2025-07,20,IndusInd Bank,Private sector bank,211.2,89.96,9.93,0.1,0.72,80.64,Indusind Bank Ltd.
+2025-07,21,IDBI Bank,Private sector bank,204.29,93.45,6.33,0.22,0.67,88,IDBI Bank Ltd.
+2025-07,22,Yes Bank,Private sector bank,203.24,92.22,7.68,0.11,0.29,86.92,Yes Bank Ltd.
+2025-07,23,Karnataka Bank,Private sector bank,140.62,92.18,7.41,0.41,0.4,75.69,Karnataka Bank
+2025-07,24,Tri O Tech Solutions Private,Other,124.55,100,0,0,,0,Tri O Tech Solutions Private Limited
+2025-07,25,IDFC Bank,Private sector bank,118.94,93.26,6.55,0.18,0.32,83.18,IDFC Bank Ltd.
+2025-07,26,Jammu and Kashmir Bank,Private sector bank,106.4,88.64,5.56,5.79,2.28,11.94,The Jammu & Kashmir Bank Limited
+2025-07,27,Karur Vysya Bank,Private sector bank,95.01,92.55,6.64,0.81,0.39,65.16,Karur Vysya Bank
+2025-07,28,Bandhan Bank,Private sector bank,90.18,93.92,5.41,0.67,0.39,82.42,Bandhan Bank limited
+2025-07,29,AU Small Finance Bank,Small finance bank,77.71,89.21,10.11,0.68,0.34,70.5,AU Small Finance Bank
+2025-07,30,South Indian Bank,Private sector bank,72.87,94.68,5.08,0.24,0.15,99.26,The South Indian Bank Limited
+2025-07,31,Jio Payments Bank,Payments bank,58.03,86.07,12.54,1.39,0.53,84.05,JIO Payments Bank Ltd
+2025-07,32,Punjab and Sind Bank,Public sector bank,57.19,90.96,8.17,0.87,0.33,76.2,Punjab and Sind Bank
+2025-07,33,City Union Bank,Private sector bank,56.65,92.3,7.56,0.14,0.13,99.87,City Union Bank
+2025-07,34,Tamilnad Mercantile Bank,Private sector bank,55.91,91.44,7.29,1.27,0.24,67.84,Tamilnad Mercantile Bank Limited
+2025-07,35,Ujjivan Small Finance Bank,Small finance bank,54.99,89.92,8.92,1.16,0.19,80.13,Ujjivan Small Finance Bank Limited
+2025-07,36,Baroda U.P. Bank,Regional rural bank,48.24,92.71,5.61,1.68,0.32,56.53,Baroda U.P. Bank
+2025-07,37,Kerala Gramin Bank,Regional rural bank,46.93,91.33,7.04,1.64,0.42,85.31,Kerala Gramin Bank
+2025-07,38,NSDL Payments Bank,Payments bank,45.7,84.88,14.23,0.89,0.3,74.6,NSDL Payments Bank Limited
+2025-07,39,Telangana Grameena Bank,Regional rural bank,40.36,88.11,10.35,1.54,0.38,56.78,Telangana Grameena Bank
+2025-07,40,Maharashtra Gramin Bank,Regional rural bank,37.37,84.63,13.82,1.56,0.2,62.99,Maharashtra Gramin Bank
+2025-07,41,Rajasthan Marudhara Gramin Bank,Regional rural bank,36.15,85.28,12.34,2.38,0.32,40.95,Rajasthan Marudhara Gramin Bank
+2025-07,42,Karnataka Gramin Bank,Regional rural bank,34.96,89.09,10.03,0.88,0.19,91.19,Karnataka Gramin Bank
+2025-07,43,ESAF Small Finance Bank,Small finance bank,33.38,95.7,4.26,0.04,0.09,97.84,ESAF Small Finance Bank Ltd
+2025-07,44,Andhra Pragathi Grameena Bank,Regional rural bank,31.91,82.27,13.96,3.78,0.28,32.42,Andhra Pragathi Grameena Bank
+2025-07,45,DBS Bank India,Foreign bank,31.81,93.09,6.76,0.15,0.08,95.78,DBS Bank India Limited
+2025-07,46,RBL Bank,Private sector bank,31.22,92.43,7.09,0.48,0.1,79.93,RBL Bank Ltd.
+2025-07,47,Equitas Small Finance Bank,Small finance bank,30.07,91.14,8.86,0.01,0.08,99.28,Equitas Small Finance Bank
+2025-07,48,Saraswat Co-operative Bank,Co-operative bank,29.63,94.75,5.11,0.15,0.06,96.44,Saraswat Co-operative Bank
+2025-07,49,Sarva Haryana Gramin Bank,Regional rural bank,26.28,94.29,4.7,1.01,0.18,57.32,Sarva Haryana Gramin Bank
+2025-07,50,Standard Chartered Bank,Foreign bank,23.69,95.49,4.22,0.3,0.06,69.11,Standard Chartered Bank
+2025-08,1,State Bank of India,Public sector bank,5368.7431,93.66,5.92,0.42,14.51,97.89,State Bank of India
+2025-08,2,HDFC Bank,Private sector bank,1581.0942,95.37,4.63,0.01,3.51,98.73,HDFC Bank Ltd.
+2025-08,3,Bank of Baroda,Public sector bank,1369.5263,91.44,8.5,0.05,3.73,99.03,Bank of Baroda
+2025-08,4,Union Bank of India,Public sector bank,1233.1955,92.23,7.02,0.75,4.64,61.93,Union Bank of India
+2025-08,5,Punjab National Bank,Public sector bank,1131.314,91.2,8.61,0.19,3.52,97.66,Punjab National Bank
+2025-08,6,Kotak Mahindra Bank,Private sector bank,978.169,92.39,7.47,0.13,2.46,90.51,Kotak Mahindra Bank
+2025-08,7,Canara Bank,Public sector bank,970.6275,92.73,6.92,0.36,2.54,89.02,Canara Bank
+2025-08,8,Axis Bank,Private sector bank,902.8712,94.96,5.03,0.02,1.77,99.76,Axis Bank Ltd.
+2025-08,9,ICICI Bank,Private sector bank,752.7799,95.66,3.82,0.52,2.11,84.15,ICICI Bank Ltd.
+2025-08,10,India Post Payments Bank,Payments bank,674.5919,87.92,11.15,0.93,3.26,74.86,India Post Payments Bank Limited
+2025-08,11,Indian Bank,Public sector bank,653.8659,93.05,6.81,0.14,1.35,1.9,Indian Bank
+2025-08,12,Airtel Payments Bank,Payments bank,637.2285,85.83,14.05,0.12,2.61,99.17,Airtel Payments Bank Limited
+2025-08,13,Bank of India,Public sector bank,605.0953,88.96,6.72,4.32,5.14,57.77,Bank Of India
+2025-08,14,Indian Overseas Bank,Public sector bank,330.1478,92.9,6.47,0.64,1.24,46.6,Indian Overseas Bank
+2025-08,15,Central Bank of India,Public sector bank,307.7657,91.12,7.81,1.08,1.65,80.86,Central Bank of India
+2025-08,16,UCO Bank,Public sector bank,283.9273,91.7,7.93,0.37,0.94,85.11,UCO Bank
+2025-08,17,Federal Bank,Private sector bank,266.427,93.11,6.3,0.59,0.77,84.27,Federal Bank Ltd.
+2025-08,18,Fino Payments Bank,Payments bank,237.4706,86.17,12.42,1.42,1.08,85.22,Fino Payments Bank Ltd.
+2025-08,19,Bank of Maharashtra,Public sector bank,218.9674,93.57,6.37,0.06,0.55,92.61,Bank of Maharashtra
+2025-08,20,IndusInd Bank,Private sector bank,216.9539,90.15,9.59,0.26,0.81,72.79,Indusind Bank Ltd.
+2025-08,21,IDBI Bank,Private sector bank,206.6935,92.78,6.38,0.83,0.67,83.82,IDBI Bank Ltd.
+2025-08,22,Yes Bank,Private sector bank,177.6573,91.49,8.37,0.15,0.3,84.27,Yes Bank Ltd.
+2025-08,23,Karnataka Bank,Private sector bank,142.0027,92.82,7.11,0.07,0.31,88.41,Karnataka Bank
+2025-08,24,Tri O Tech Solutions Private,Other,134.9203,100,0,0,,,Tri O Tech Solutions Private Limited
+2025-08,25,IDFC Bank,Private sector bank,120.4733,93.64,6.28,0.08,0.28,89.06,IDFC Bank Ltd.
+2025-08,26,Jammu and Kashmir Bank,Private sector bank,99.011,93.01,5.82,1.17,0.68,36.82,The Jammu & Kashmir Bank Limited
+2025-08,27,Karur Vysya Bank,Private sector bank,95.1297,92.9,6.51,0.59,0.25,83.08,Karur Vysya Bank
+2025-08,28,Bandhan Bank,Private sector bank,92.4441,94.48,5.37,0.15,0.31,97.93,Bandhan Bank limited
+2025-08,29,AU Small Finance Bank,Small finance bank,79.2646,88.14,9.53,2.33,0.67,52.38,AU Small Finance Bank
+2025-08,30,South Indian Bank,Private sector bank,76.0638,95.03,4.73,0.24,0.13,98.14,The South Indian Bank Limited
+2025-08,31,Jio Payments Bank,Payments bank,61.0091,84.15,12.3,3.55,0.54,87.22,JIO Payments Bank Ltd
+2025-08,32,Punjab and Sind Bank,Public sector bank,59.0441,90.64,8.5,0.86,0.31,83.01,Punjab and Sind Bank
+2025-08,33,City Union Bank,Private sector bank,57.2636,92.59,7.3,0.11,0.1,99.53,City Union Bank
+2025-08,34,Tamilnad Mercantile Bank,Private sector bank,55.8569,92.16,6.56,1.28,0.2,54.34,Tamilnad Mercantile Bank Limited
+2025-08,35,Ujjivan Small Finance Bank,Small finance bank,54.7739,90.46,8.26,1.28,0.21,71.19,Ujjivan Small Finance Bank Limited
+2025-08,36,Baroda U.P. Bank,Regional rural bank,53.7841,87.67,4.69,7.63,0.92,44.49,Baroda U.P. Bank
+2025-08,37,NSDL Payments Bank,Payments bank,51.3281,85.08,13.62,1.3,0.39,71.78,NSDL Payments Bank Limited
+2025-08,38,Kerala Gramin Bank,Regional rural bank,50.9186,90.77,6.54,2.69,0.51,70.32,Kerala Gramin Bank
+2025-08,39,Telangana Grameena Bank,Regional rural bank,40.4234,88.02,9.51,2.47,0.35,44.22,Telangana Grameena Bank
+2025-08,40,Maharashtra Gramin Bank,Regional rural bank,38.0799,83.77,13.79,2.44,0.23,52.46,Maharashtra Gramin Bank
+2025-08,41,ESAF Small Finance Bank,Small finance bank,34.9564,95.92,4.01,0.08,0.08,98.84,ESAF Small Finance Bank Ltd
+2025-08,42,Karnataka Gramin Bank,Regional rural bank,34.8928,88.91,9.83,1.26,0.23,67.83,Karnataka Gramin Bank
+2025-08,43,Rajasthan Marudhara Gramin Bank,Regional rural bank,32.7266,85.57,11.74,2.69,0.4,31.73,Rajasthan Marudhara Gramin Bank
+2025-08,44,RBL Bank,Private sector bank,32.147,92.71,6.73,0.56,0.09,76.46,RBL Bank Ltd.
+2025-08,45,Andhra Pragathi Grameena Bank,Regional rural bank,32.0681,83.11,13.12,3.77,0.24,60.28,Andhra Pragathi Grameena Bank
+2025-08,46,DBS Bank India,Foreign bank,31.3691,92.08,6.44,1.48,0.11,60.18,DBS Bank India Limited
+2025-08,47,Saraswat Co-operative Bank,Co-operative bank,30.0247,94.06,4.57,1.37,0.09,71.34,Saraswat Co-operative Bank
+2025-08,48,Equitas Small Finance Bank,Small finance bank,29.4263,91.02,8.64,0.33,0.1,68.99,Equitas Small Finance Bank
+2025-08,49,Sarva Haryana Gramin Bank,Regional rural bank,26.5006,92.03,4.46,3.51,0.24,42.86,Sarva Haryana Gramin Bank
+2025-08,50,North East Small Finance Bank,Small finance bank,24.3523,96.83,3.09,0.08,0.08,91.11,North East Small Finance Bank Ltd
+2025-09,1,State Bank of India,Public sector bank,5275.1181,93.04,6.32,0.64,17.37,91.38,State Bank of India
+2025-09,2,HDFC Bank,Private sector bank,1536.1344,95.06,4.94,0.01,3.51,97.83,HDFC Bank Ltd.
+2025-09,3,Bank of Baroda,Public sector bank,1356.342,91.15,8.73,0.13,4.21,97.01,Bank of Baroda
+2025-09,4,Union Bank of India,Public sector bank,1215.1191,92.8,7.15,0.05,3.43,92.32,Union Bank of India
+2025-09,5,Punjab National Bank,Public sector bank,1118.17,89.93,9.93,0.14,3.6,96.6,Punjab National Bank
+2025-09,6,Kotak Mahindra Bank,Private sector bank,965.8495,92.3,7.6,0.1,2.5,94.28,Kotak Mahindra Bank
+2025-09,7,Canara Bank,Public sector bank,962.5963,92.52,7.19,0.28,2.71,86.72,Canara Bank
+2025-09,8,Axis Bank,Private sector bank,902.4776,94.95,5.04,0.01,1.96,96.25,Axis Bank Ltd.
+2025-09,9,ICICI Bank,Private sector bank,730.1082,95.92,4.07,0.01,1.36,97.44,ICICI Bank Ltd.
+2025-09,10,India Post Payments Bank,Payments bank,657.464,85.38,13.18,1.44,4.61,59.76,India Post Payments Bank Limited
+2025-09,11,Indian Bank,Public sector bank,647.0942,92.65,7.16,0.2,1.77,1.77,Indian Bank
+2025-09,12,Airtel Payments Bank,Payments bank,626.5973,84.66,15.11,0.23,3.3,96.95,Airtel Payments Bank Limited
+2025-09,13,Bank of India,Public sector bank,603.9428,93.55,6.26,0.19,2.34,89.43,Bank Of India
+2025-09,14,Indian Overseas Bank,Public sector bank,329.039,93.42,6.32,0.26,1.24,74.44,Indian Overseas Bank
+2025-09,15,Central Bank of India,Public sector bank,311.9077,91.34,7.99,0.66,1.41,91.49,Central Bank of India
+2025-09,16,UCO Bank,Public sector bank,281.6774,90.75,8.47,0.79,1.56,66.23,UCO Bank
+2025-09,17,Federal Bank,Private sector bank,259.3235,93.47,6.48,0.05,0.58,97.05,Federal Bank Ltd.
+2025-09,18,Fino Payments Bank,Payments bank,231.1322,85.06,13.61,1.32,1.07,86.03,Fino Payments Bank Ltd.
+2025-09,19,IndusInd Bank,Private sector bank,213.8983,89.6,10.1,0.3,0.91,73.64,Indusind Bank Ltd.
+2025-09,20,Bank of Maharashtra,Public sector bank,213.3714,93.2,6.49,0.3,0.76,72.18,Bank of Maharashtra
+2025-09,21,IDBI Bank,Private sector bank,201.5732,93.14,6.35,0.51,0.69,76.64,IDBI Bank Ltd.
+2025-09,22,Yes Bank,Private sector bank,163.1485,90.69,9.17,0.14,0.33,82.27,Yes Bank Ltd.
+2025-09,23,Karnataka Bank,Private sector bank,141.2413,92.61,7.22,0.16,0.42,86.07,Karnataka Bank
+2025-09,24,Tri O Tech Solutions Private,Other,139.135,100,0,0,,,Tri O Tech Solutions Private Limited
+2025-09,25,IDFC Bank,Private sector bank,114.395,93.3,6.67,0.03,0.29,93.12,IDFC Bank Ltd.
+2025-09,26,Jammu and Kashmir Bank,Private sector bank,94.6228,93.33,6.2,0.47,0.43,60.3,The Jammu & Kashmir Bank Limited
+2025-09,27,Karur Vysya Bank,Private sector bank,92.7097,92.73,6.88,0.4,0.28,89.51,Karur Vysya Bank
+2025-09,28,Bandhan Bank,Private sector bank,91.715,94.77,4.91,0.32,0.4,90.53,BANDHAN BANK LIMITED
+2025-09,29,AU Small Finance Bank,Small finance bank,77.1559,89.48,9.86,0.66,0.35,75.21,AU Small Finance Bank
+2025-09,30,South Indian Bank,Private sector bank,73.9632,94.74,4.96,0.3,0.14,98.2,The South Indian Bank Limited
+2025-09,31,Jio Payments Bank,Payments bank,63.7111,86.3,13,0.7,0.41,95.72,JIO Payments Bank Ltd
+2025-09,32,Punjab and Sind Bank,Public sector bank,59.0376,90.1,8.39,1.51,0.43,62.6,Punjab and Sind Bank
+2025-09,33,City Union Bank,Private sector bank,56.0566,92.58,7.27,0.15,0.13,96.36,City Union Bank
+2025-09,34,Tamilnad Mercantile Bank,Private sector bank,55.1857,92.93,6.8,0.28,0.15,89.39,Tamilnad Mercantile Bank Limited
+2025-09,35,Baroda U.P. Bank,Regional rural bank,54.0213,85.15,4.64,10.22,1.45,43.42,Baroda U.P. Bank
+2025-09,36,Ujjivan Small Finance Bank,Small finance bank,53.826,91.01,8.54,0.45,0.2,85,Ujjivan Small Finance Bank Limited
+2025-09,37,NSDL Payments Bank,Payments bank,50.7166,83.8,14.81,1.4,0.43,71.15,NSDL Payments Bank Limited
+2025-09,38,Kerala Gramin Bank,Regional rural bank,49.9352,87.81,6.32,5.88,0.88,66.18,Kerala Gramin Bank
+2025-09,39,Rajasthan Marudhara Gramin Bank,Regional rural bank,42.7762,86.27,11.97,1.76,0.42,43.83,Rajasthan Marudhara Gramin Bank
+2025-09,40,Telangana Grameena Bank,Regional rural bank,39.8695,88.26,9.3,2.44,0.37,39.15,Telangana Grameena Bank
+2025-09,41,ESAF Small Finance Bank,Small finance bank,34.0255,95.8,4.06,0.14,0.11,88.78,ESAF Small Finance Bank Ltd
+2025-09,42,Andhra Pragathi Grameena Bank,Regional rural bank,31.4561,83.27,13.51,3.22,0.15,63.33,Andhra Pragathi Grameena Bank
+2025-09,43,Karnataka Gramin Bank,Regional rural bank,31.1657,83.04,11.11,5.85,0.6,37.6,Karnataka Gramin Bank
+2025-09,44,Maharashtra Gramin Bank,Regional rural bank,30.4687,83.19,13.69,3.12,0.23,50.4,Maharashtra Gramin Bank
+2025-09,45,DBS Bank India,Foreign bank,30.3341,93.33,6.61,0.07,0.08,94.32,DBS Bank India Limited
+2025-09,46,RBL Bank,Private sector bank,29.7426,92.7,6.77,0.53,0.1,52.6,RBL Bank Ltd.
+2025-09,47,Saraswat Co-operative Bank,Co-operative bank,29.2671,94.81,4.68,0.51,0.09,77.34,Saraswat Co-operative Bank
+2025-09,48,North East Small Finance Bank,Small finance bank,28.5879,96.49,3.47,0.04,0.1,93.21,North East Small Finance Bank Ltd
+2025-09,49,Equitas Small Finance Bank,Small finance bank,28.2901,91.11,8.61,0.28,0.1,83.43,Equitas Small Finance Bank
+2025-09,50,Sarva Haryana Gramin Bank,Regional rural bank,26.2651,93.15,4.66,2.2,0.28,43.69,Sarva Haryana Gramin Bank
+2025-10,1,State Bank of India,Public sector bank,5531.27,92.89,6.56,0.55,16.13,93.05,State Bank of India
+2025-10,2,HDFC Bank,Private sector bank,1638.91,95.09,4.89,0.02,3.91,98.04,HDFC Bank Ltd.
+2025-10,3,Bank of Baroda,Public sector bank,1438.02,91.21,8.75,0.04,4.34,99.1,Bank of Baroda
+2025-10,4,Union Bank of India,Public sector bank,1282.39,92.53,7.43,0.04,3.56,93.12,Union Bank of India
+2025-10,5,Punjab National Bank,Public sector bank,1156.34,90.06,9.73,0.21,4.31,88.88,Punjab National Bank
+2025-10,6,Kotak Mahindra Bank,Private sector bank,1031.11,92.04,7.93,0.03,2.55,97.62,Kotak Mahindra Bank
+2025-10,7,Canara Bank,Public sector bank,1014.04,92.52,7.42,0.06,2.56,95.72,Canara Bank
+2025-10,8,Axis Bank,Private sector bank,954.46,94.92,5.08,0,2,98.81,Axis Bank Ltd.
+2025-10,9,ICICI Bank,Private sector bank,769.72,95.94,4.05,0.01,1.39,99.6,ICICI Bank Ltd.
+2025-10,10,India Post Payments Bank,Payments bank,712.41,85.72,13.54,0.74,3.8,81.92,India Post Payments Bank Limited
+2025-10,11,Indian Bank,Public sector bank,687.32,92.42,7.47,0.11,1.8,95.19,Indian Bank
+2025-10,12,Airtel Payments Bank,Payments bank,671.92,83.17,16.77,0.06,2.95,99.32,Airtel Payments Bank Limited
+2025-10,13,Bank of India,Public sector bank,642.99,93.23,6.46,0.31,2.64,89.57,Bank Of India
+2025-10,14,Indian Overseas Bank,Public sector bank,350.56,93.12,6.82,0.07,1.02,97.18,Indian Overseas Bank
+2025-10,15,Central Bank of India,Public sector bank,333.63,90.91,8.58,0.51,1.5,88.89,Central Bank of India
+2025-10,16,UCO Bank,Public sector bank,296.04,90.21,9.46,0.33,1.15,91.39,UCO Bank
+2025-10,17,Federal Bank,Private sector bank,273.16,93.13,6.84,0.04,0.54,99.49,Federal Bank Ltd.
+2025-10,18,Fino Payments Bank,Payments bank,248.52,83.26,14.88,1.86,1.09,88.62,Fino Payments Bank Ltd.
+2025-10,19,Bank of Maharashtra,Public sector bank,230.93,93.5,6.37,0.13,0.65,86.53,Bank of Maharashtra
+2025-10,20,IndusInd Bank,Private sector bank,225.19,88.93,10.76,0.31,0.97,69.45,Indusind Bank Ltd.
+2025-10,21,IDBI Bank,Private sector bank,210.68,93.7,5.93,0.37,0.63,76.49,IDBI Bank Ltd.
+2025-10,22,Yes Bank,Private sector bank,189.91,91.86,8.05,0.09,0.33,85.78,Yes Bank Ltd.
+2025-10,23,Karnataka Bank,Private sector bank,147.34,92.27,7.53,0.2,0.57,93.86,Karnataka Bank
+2025-10,24,Tri O Tech Solutions Private,Other,145.04,100,0,0,,0,Tri O Tech Solutions Private Limited
+2025-10,25,IDFC Bank,Private sector bank,121.18,92.94,6.95,0.12,0.31,91.77,IDFC Bank Ltd.
+2025-10,26,Jammu and Kashmir Bank,Private sector bank,103.76,92.63,6.05,1.32,0.73,47.98,The Jammu & Kashmir Bank Limited
+2025-10,27,Karur Vysya Bank,Private sector bank,95.19,92.21,7.4,0.38,0.27,78.5,Karur Vysya Bank
+2025-10,28,Bandhan Bank,Private sector bank,94.16,94.98,4.68,0.34,0.37,98.35,BANDHAN BANK LIMITED
+2025-10,29,AU Small Finance Bank,Small finance bank,82.21,87.77,10.42,1.81,0.63,42.32,AU Small Finance Bank
+2025-10,30,South Indian Bank,Private sector bank,76.87,94.75,5.19,0.06,0.14,97.24,The South Indian Bank Limited
+2025-10,31,Jio Payments Bank,Payments bank,71.17,85.77,13.86,0.37,0.55,94.36,JIO Payments Bank Ltd
+2025-10,32,Punjab and Sind Bank,Public sector bank,61.44,86.2,8.82,4.98,0.77,42.63,Punjab and Sind Bank
+2025-10,33,Uttar Pradesh Gramin Bank,Regional rural bank,61.35,89.55,5.84,4.61,0.89,46.5,Uttar Pradesh Gramin Bank
+2025-10,34,NSDL Payments Bank,Payments bank,58.08,82.56,17.11,0.33,0.37,90.05,NSDL Payments Bank Limited
+2025-10,35,City Union Bank,Private sector bank,57.97,92.33,7.51,0.16,0.13,99.47,City Union Bank
+2025-10,36,Tamilnad Mercantile Bank,Private sector bank,57.59,92.63,6.98,0.39,0.15,84.16,Tamilnad Mercantile Bank Limited
+2025-10,37,Ujjivan Small Finance Bank,Small finance bank,56.36,90.2,9.18,0.62,0.22,77.59,Ujjivan Small Finance Bank Limited
+2025-10,38,Kerala Gramin Bank,Regional rural bank,51.97,91.01,6.91,2.08,0.35,71.49,Kerala Gramin Bank
+2025-10,39,Rajasthan Gramin Bank,Regional rural bank,47.67,86.98,12.21,0.81,0.4,57.06,Rajasthan Gramin Bank
+2025-10,40,Karnataka Gramin Bank,Regional rural bank,44.83,83.94,12.24,3.82,0.71,56.17,Karnataka Gramin Bank
+2025-10,41,Telangana Grameena Bank,Regional rural bank,42.49,87.93,10,2.07,0.4,33.13,Telangana Grameena Bank
+2025-10,42,Maharashtra Gramin Bank,Regional rural bank,37.14,85.22,13.29,1.49,0.21,45.64,Maharashtra Gramin Bank
+2025-10,43,ESAF Small Finance Bank,Small finance bank,35.02,95.61,4.16,0.23,0.1,96.51,ESAF Small Finance Bank Ltd
+2025-10,44,Slice Small Finance Bank,Small finance bank,34.08,95.78,3.89,0.33,0.16,81.2,Slice Small Finance Bank Limited
+2025-10,45,Saraswat Co-operative Bank,Co-operative bank,32.19,94.7,4.7,0.59,0.1,72.24,Saraswat Co-operative Bank
+2025-10,46,DBS Bank India,Foreign bank,31.38,92.84,7.15,0.01,0.07,96.29,DBS Bank India Limited
+2025-10,47,RBL Bank,Private sector bank,29.59,91.84,8.06,0.1,0.06,87.04,RBL Bank Ltd.
+2025-10,48,Equitas Small Finance Bank,Small finance bank,29.1,91.05,8.67,0.28,0.09,84.1,Equitas Small Finance Bank
+2025-10,49,Sarva Haryana Gramin Bank,Regional rural bank,27.74,92.99,6.01,1,0.17,68.88,Sarva Haryana Gramin Bank
+2025-10,50,Standard Chartered Bank,Foreign bank,23,96.32,3.62,0.06,0.04,90.06,Standard Chartered Bank
+2025-11,1,State Bank of India,Public sector bank,5514.06,92.79,6.92,0.29,18.57,97.75,State Bank of India
+2025-11,2,HDFC Bank,Private sector bank,1587.84,94.88,5.1,0.02,3.67,93.8,HDFC Bank Ltd.
+2025-11,3,Bank of Baroda,Public sector bank,1420.1,90.48,9.41,0.11,5.06,96.82,Bank of Baroda
+2025-11,4,Union Bank of India,Public sector bank,1274.78,91.99,7.88,0.14,3.87,91.57,Union Bank of India
+2025-11,5,Punjab National Bank,Public sector bank,1130.68,90.3,9.43,0.28,4.67,95.99,Punjab National Bank
+2025-11,6,Canara Bank,Public sector bank,1012.47,91.63,7.7,0.67,3.88,79.02,Canara Bank
+2025-11,7,Kotak Mahindra Bank,Private sector bank,1010.55,91.41,8.21,0.38,3.95,70.97,Kotak Mahindra Bank
+2025-11,8,Axis Bank,Private sector bank,989.22,94.98,5.02,0,2.03,98.48,Axis Bank Ltd.
+2025-11,9,ICICI Bank,Private sector bank,743.57,95.93,3.98,0.09,1.38,96.94,ICICI Bank Ltd.
+2025-11,10,India Post Payments Bank,Payments bank,722.11,85.09,14.21,0.7,5.16,76.92,India Post Payments Bank Limited
+2025-11,11,Indian Bank,Public sector bank,688.17,91.09,8.63,0.28,2.31,89.63,Indian Bank
+2025-11,12,Airtel Payments Bank,Payments bank,655.9,81.72,18.05,0.23,4.37,94.53,Airtel Payments Bank Limited
+2025-11,13,Bank of India,Public sector bank,637.79,92.42,6.92,0.66,2.99,83.83,Bank Of India
+2025-11,14,Indian Overseas Bank,Public sector bank,353.99,91.16,6.79,2.05,3.68,78.85,Indian Overseas Bank
+2025-11,15,Central Bank of India,Public sector bank,334.49,90.4,8.67,0.93,1.96,86.33,Central Bank of India
+2025-11,16,UCO Bank,Public sector bank,293.38,89.8,10.11,0.09,1.07,93.31,UCO Bank
+2025-11,17,Federal Bank,Private sector bank,270.16,92.86,7.11,0.03,0.57,98.44,Federal Bank Ltd.
+2025-11,18,Fino Payments Bank,Payments bank,242.83,81.31,17.35,1.34,1.28,91.41,Fino Payments Bank Ltd.
+2025-11,19,Bank of Maharashtra,Public sector bank,228.31,93.27,6.65,0.08,0.66,88.18,Bank of Maharashtra
+2025-11,20,IndusInd Bank,Private sector bank,218.34,87.95,11.3,0.74,1.08,74.18,Indusind Bank Ltd.
+2025-11,21,IDBI Bank,Private sector bank,205.9,93.76,6.1,0.14,0.59,85.48,IDBI Bank Ltd.
+2025-11,22,Yes Bank,Private sector bank,175.69,90.99,8.83,0.17,0.38,73.48,Yes Bank Ltd.
+2025-11,23,Tri O Tech Solutions Private,Other,148.71,100,0,0,,0,Tri O Tech Solutions Private Limited
+2025-11,24,Karnataka Bank,Private sector bank,147.88,92.2,7.66,0.13,0.51,98.75,Karnataka Bank
+2025-11,25,IDFC Bank,Private sector bank,121.41,92.87,7.08,0.05,0.3,92.31,IDFC Bank Ltd.
+2025-11,26,Jammu and Kashmir Bank,Private sector bank,102.21,92.45,6.32,1.23,0.85,53.26,The Jammu & Kashmir Bank Limited
+2025-11,27,Karur Vysya Bank,Private sector bank,95.46,92.91,6.97,0.12,0.25,88.84,Karur Vysya Bank
+2025-11,28,Bandhan Bank,Private sector bank,92.91,94.34,4.54,1.12,0.63,65.61,BANDHAN BANK LIMITED
+2025-11,29,AU Small Finance Bank,Small finance bank,79.93,88.12,10.93,0.95,0.44,75.06,AU Small Finance Bank
+2025-11,30,South Indian Bank,Private sector bank,77.11,94.27,5.49,0.24,0.14,91.76,The South Indian Bank Limited
+2025-11,31,Jio Payments Bank,Payments bank,75.81,82.97,15.06,1.97,0.84,86.61,JIO Payments Bank Ltd
+2025-11,32,Uttar Pradesh Gramin Bank,Regional rural bank,65.09,91.7,4.8,3.5,0.94,48.08,Uttar Pradesh Gramin Bank
+2025-11,33,Punjab and Sind Bank,Public sector bank,59.84,90.13,9.04,0.83,0.3,95.9,Punjab and Sind Bank
+2025-11,34,NSDL Payments Bank,Payments bank,58.75,81.88,17.43,0.69,0.56,89.64,NSDL Payments Bank Limited
+2025-11,35,City Union Bank,Private sector bank,57.73,92.19,7.72,0.08,0.11,98.9,City Union Bank
+2025-11,36,Tamilnad Mercantile Bank,Private sector bank,57.69,92.37,7.18,0.45,0.17,79.53,Tamilnad Mercantile Bank Limited
+2025-11,37,Ujjivan Small Finance Bank,Small finance bank,55.38,90.12,9.66,0.22,0.2,94.77,Ujjivan Small Finance Bank Limited
+2025-11,38,Kerala Gramin Bank,Regional rural bank,52.13,92.25,6.96,0.78,0.29,54.51,Kerala Gramin Bank
+2025-11,39,Rajasthan Gramin Bank,Regional rural bank,49.22,84.89,12.28,2.83,0.48,58.94,Rajasthan Gramin Bank
+2025-11,40,Karnataka Gramin Bank,Regional rural bank,48.12,87.01,10.7,2.29,0.51,55.91,Karnataka Gramin Bank
+2025-11,41,Telangana Grameena Bank,Regional rural bank,44.51,88.25,10.18,1.57,0.2,79.41,Telangana Grameena Bank
+2025-11,42,Slice Small Finance Bank,Small finance bank,40.67,95.52,4.28,0.2,0.22,88.89,Slice Small Finance Bank Limited
+2025-11,43,Maharashtra Gramin Bank,Regional rural bank,37.47,85.79,13.44,0.76,0.17,58.41,Maharashtra Gramin Bank
+2025-11,44,ESAF Small Finance Bank,Small finance bank,34.85,95.3,4.07,0.64,0.13,87.85,ESAF Small Finance Bank Ltd
+2025-11,45,Andhra Pradesh Grameena Bank,Regional rural bank,31.72,89.48,8.96,1.56,0.24,57.35,Andhra Pradesh Grameena Bank
+2025-11,46,Saraswat Co-operative Bank,Co-operative bank,31.18,94.43,5.13,0.44,0.08,80.17,Saraswat Co-operative Bank
+2025-11,47,DBS Bank India,Foreign bank,30.93,92.4,7.47,0.13,0.08,94.01,DBS Bank India Limited
+2025-11,48,RBL Bank,Private sector bank,28.73,91.68,7.94,0.38,0.07,74.05,RBL Bank Ltd.
+2025-11,49,Equitas Small Finance Bank,Small finance bank,28.07,90.71,9.09,0.2,0.09,96.14,Equitas Small Finance Bank
+2025-11,50,Sarva Haryana Gramin Bank,Regional rural bank,26.58,92.15,7.47,0.39,0.17,82.97,Sarva Haryana Gramin Bank
+2025-12,1,State Bank of India,Public sector bank,5833.74,91.89,7.54,0.57,18.25,97.54,State Bank of India
+2025-12,2,HDFC Bank,Private sector bank,1654.3,94.3,5.67,0.03,3.88,92.97,HDFC Bank Ltd.
+2025-12,3,Bank of Baroda,Public sector bank,1514.5,89.57,10.32,0.11,5.36,98.9,Bank of Baroda
+2025-12,4,Union Bank of India,Public sector bank,1346.98,90.75,8.66,0.58,5.47,67.95,Union Bank of India
+2025-12,5,Punjab National Bank,Public sector bank,1206.23,89.29,10.15,0.56,5.64,89.78,Punjab National Bank
+2025-12,6,Axis Bank,Private sector bank,1107.12,94.87,5.12,0.01,2.11,99.69,Axis Bank Ltd.
+2025-12,7,Canara Bank,Public sector bank,1076.87,90.95,8.24,0.8,4.54,76.4,Canara Bank
+2025-12,8,Kotak Mahindra Bank,Private sector bank,1075.99,90.79,9.19,0.01,3.01,96.27,Kotak Mahindra Bank
+2025-12,9,ICICI Bank,Private sector bank,777.48,95.74,4.2,0.05,1.4,97.08,ICICI Bank Ltd.
+2025-12,10,India Post Payments Bank,Payments bank,770.88,84.39,14.98,0.63,4.63,92.76,India Post Payments Bank Limited
+2025-12,11,Indian Bank,Public sector bank,728.78,91.08,8.69,0.22,2.51,92.97,Indian Bank
+2025-12,12,Airtel Payments Bank,Payments bank,713.93,80.83,18.93,0.24,4.42,93.44,Airtel Payments Bank Limited
+2025-12,13,Bank of India,Public sector bank,675.44,92.49,7.29,0.22,2.58,94.4,Bank Of India
+2025-12,14,Indian Overseas Bank,Public sector bank,373.86,91.34,7.65,1.01,1.21,69.35,Indian Overseas Bank
+2025-12,15,Central Bank of India,Public sector bank,361.51,89.74,9.46,0.81,2.29,82.16,Central Bank of India
+2025-12,16,UCO Bank,Public sector bank,311.19,89.39,10.46,0.15,1.31,86.85,UCO Bank
+2025-12,17,Federal Bank,Private sector bank,287.32,92.27,7.62,0.11,0.65,95.84,Federal Bank Ltd.
+2025-12,18,Fino Payments Bank,Payments bank,257.61,81.75,17.75,0.51,1.41,89.47,Fino Payments Bank Ltd.
+2025-12,19,Bank of Maharashtra,Public sector bank,241.41,92.5,7.23,0.27,0.78,75.21,Bank of Maharashtra
+2025-12,20,IndusInd Bank,Private sector bank,232.46,87.6,12.15,0.25,1.03,76.41,Indusind Bank Ltd.
+2025-12,21,IDBI Bank,Private sector bank,216.21,92.87,6.73,0.4,0.7,74.23,IDBI Bank Ltd.
+2025-12,22,Yes Bank,Private sector bank,182.31,90.49,9.39,0.12,0.34,87.17,Yes Bank Ltd.
+2025-12,23,Karnataka Bank,Private sector bank,158.04,91.61,8.24,0.15,0.54,94.62,Karnataka Bank
+2025-12,24,Tri O Tech Solutions Private,Other,157.89,100,0,0,,0,Tri O Tech Solutions Private Limited
+2025-12,25,IDFC Bank,Private sector bank,126.76,92.29,7.68,0.03,0.33,88.23,IDFC Bank Ltd.
+2025-12,26,Jammu and Kashmir Bank,Private sector bank,107.49,92.54,6.96,0.5,0.63,77.36,The Jammu & Kashmir Bank Limited
+2025-12,27,Karur Vysya Bank,Private sector bank,102.37,92.51,7.37,0.12,0.3,84.63,Karur Vysya Bank
+2025-12,28,Bandhan Bank,Private sector bank,97.47,95.42,4.58,0,0.43,97.99,BANDHAN BANK LIMITED
+2025-12,29,Jio Payments Bank,Payments bank,85.37,80.99,16.26,2.75,1.08,97.16,JIO Payments Bank Ltd
+2025-12,30,AU Small Finance Bank,Small finance bank,85.25,88.18,11.66,0.16,0.35,91.62,AU Small Finance Bank
+2025-12,31,South Indian Bank,Private sector bank,81.38,94.38,5.58,0.04,0.15,99.04,The South Indian Bank Limited
+2025-12,32,Uttar Pradesh Gramin Bank,Regional rural bank,71.45,91.42,4.52,4.06,1.04,45.06,Uttar Pradesh Gramin Bank
+2025-12,33,NSDL Payments Bank,Payments bank,67.06,79.15,18.67,2.19,0.86,76.31,NSDL Payments Bank Limited
+2025-12,34,Punjab and Sind Bank,Public sector bank,62.97,87.64,10.95,1.41,0.52,60.95,Punjab and Sind Bank
+2025-12,35,Tamilnad Mercantile Bank,Private sector bank,62.47,91.74,7.44,0.83,0.25,70.9,Tamilnad Mercantile Bank Limited
+2025-12,36,City Union Bank,Private sector bank,61.25,91.82,8.11,0.07,0.15,95.68,City Union Bank
+2025-12,37,Ujjivan Small Finance Bank,Small finance bank,59.73,88.34,11.5,0.16,0.21,94.27,Ujjivan Small Finance Bank Limited
+2025-12,38,Kerala Gramin Bank,Regional rural bank,55.2,92.26,7.43,0.31,0.21,67.92,Kerala Gramin Bank
+2025-12,39,Rajasthan Gramin Bank,Regional rural bank,54.91,84.05,12.66,3.29,0.69,50.33,Rajasthan Gramin Bank
+2025-12,40,Karnataka Gramin Bank,Regional rural bank,53.94,88.85,10.88,0.27,0.22,77.66,Karnataka Gramin Bank
+2025-12,41,Slice Small Finance Bank,Small finance bank,48.39,95.36,4.51,0.12,0.22,90.62,Slice Small Finance Bank Limited
+2025-12,42,Telangana Grameena Bank,Regional rural bank,47.72,88.63,10.65,0.71,0.19,90.13,Telangana Grameena Bank
+2025-12,43,Andhra Pradesh Grameena Bank,Regional rural bank,39.67,91.41,7.66,0.93,0.23,55.25,Andhra Pradesh Grameena Bank
+2025-12,44,Maharashtra Gramin Bank,Regional rural bank,39.27,84.54,13.94,1.52,0.26,37.41,Maharashtra Gramin Bank
+2025-12,45,ESAF Small Finance Bank,Small finance bank,36.95,95.86,3.85,0.3,0.12,96.96,ESAF Small Finance Bank Ltd
+2025-12,46,Saraswat Co-operative Bank,Co-operative bank,33.09,94.17,5.28,0.56,0.1,70.21,Saraswat Co-operative Bank
+2025-12,47,DBS Bank India,Foreign bank,32.42,91.93,8.02,0.05,0.08,95.64,DBS Bank India Limited
+2025-12,48,RBL Bank,Private sector bank,31.79,92.57,7.36,0.07,0.06,89.37,RBL Bank Ltd.
+2025-12,49,Equitas Small Finance Bank,Small finance bank,29.61,90.25,9.74,0.01,0.09,99.47,Equitas Small Finance Bank
+2025-12,50,Sarva Haryana Gramin Bank,Regional rural bank,27.78,91.17,6.97,1.87,0.38,45.62,Sarva Haryana Gramin Bank
+2026-01,1,State Bank of India,Public sector bank,5855.79,92.07,7.61,0.32,23.23,95.9,State Bank of India
+2026-01,2,HDFC Bank,Private sector bank,1651.17,94.08,5.87,0.05,4.63,92.59,HDFC Bank Ltd.
+2026-01,3,Bank of Baroda,Public sector bank,1542.14,89.46,10.53,0.01,7,99.53,Bank of Baroda
+2026-01,4,Union Bank of India,Public sector bank,1353.05,91.03,8.72,0.24,5.87,82.26,Union Bank of India
+2026-01,5,Punjab National Bank,Public sector bank,1222.89,88.58,10.88,0.54,8.57,79.78,Punjab National Bank
+2026-01,6,Canara Bank,Public sector bank,1093.77,90.83,8.63,0.55,4.96,82.46,Canara Bank
+2026-01,7,Kotak Mahindra Bank,Private sector bank,1091.42,90.27,9.73,0,3.9,98.25,Kotak Mahindra Bank
+2026-01,8,Axis Bank,Private sector bank,1016.49,94.22,5.78,0,2.73,97,Axis Bank Ltd.
+2026-01,9,India Post Payments Bank,Payments bank,832.71,82.08,17.28,0.64,6.51,94.82,INDIA POST PAYMENTS BANK LIMITED
+2026-01,10,ICICI Bank,Private sector bank,764.26,95.29,4.3,0.4,2.11,81.55,ICICI Bank Ltd.
+2026-01,11,Indian Bank,Public sector bank,738.42,90.76,9.05,0.19,2.88,97.69,Indian Bank
+2026-01,12,Airtel Payments Bank,Payments bank,738.09,78.94,20.89,0.18,5.96,98.39,Airtel Payments Bank Limited
+2026-01,13,Bank of India,Public sector bank,687.39,92.22,7.73,0.05,3.32,96.95,Bank Of India
+2026-01,14,Indian Overseas Bank,Public sector bank,383.18,91.59,8.2,0.21,1.72,89.05,Indian Overseas Bank
+2026-01,15,Central Bank of India,Public sector bank,373.55,89.66,10.06,0.28,2.18,94.26,Central Bank of India
+2026-01,16,UCO Bank,Public sector bank,316.57,88.67,11.31,0.02,1.51,96.97,UCO Bank
+2026-01,17,Federal Bank,Private sector bank,290.33,92.04,7.93,0.03,0.76,98.66,Federal Bank Ltd.
+2026-01,18,Bank of Maharashtra,Public sector bank,246.23,92.49,7.5,0.01,0.79,95.72,Bank of Maharashtra
+2026-01,19,IndusInd Bank,Private sector bank,237.56,87.16,12.68,0.16,1.3,82.57,Indusind Bank Ltd.
+2026-01,20,Fino Payments Bank,Payments bank,229.08,78.32,20.92,0.77,2.3,68.82,Fino Payments Bank Ltd.
+2026-01,21,IDBI Bank,Private sector bank,218.9,92.87,6.98,0.15,0.75,84.37,IDBI Bank Ltd.
+2026-01,22,Yes Bank,Private sector bank,172.58,91.14,8.8,0.06,0.4,92.23,Yes Bank Ltd.
+2026-01,23,Tri O Tech Solutions Private,Other,159.92,100,0,0,,0,Tri O Tech Solutions Private Limited
+2026-01,24,Karnataka Bank,Private sector bank,155.9,90.67,9.09,0.24,0.58,98.12,Karnataka Bank
+2026-01,25,IDFC Bank,Private sector bank,131.03,92.19,7.78,0.02,0.37,98.02,IDFC Bank Ltd.
+2026-01,26,Jammu and Kashmir Bank,Private sector bank,105.46,91.98,7.71,0.31,0.74,76.46,The Jammu & Kashmir Bank Limited
+2026-01,27,Karur Vysya Bank,Private sector bank,101.3,92.31,7.55,0.13,0.31,89.68,Karur Vysya Bank
+2026-01,28,Bandhan Bank,Private sector bank,99.04,95.22,4.49,0.29,0.58,97.6,BANDHAN BANK LIMITED
+2026-01,29,Jio Payments Bank,Payments bank,90.12,82.46,16.83,0.71,1.43,96.76,JIO PAYMENTS BANK LTD
+2026-01,30,AU Small Finance Bank,Small finance bank,87.17,87.32,12.12,0.56,0.55,79.76,AU small Finance Bank
+2026-01,31,South Indian Bank,Private sector bank,81.99,94.32,5.63,0.06,0.16,99.36,The South Indian Bank Limited
+2026-01,32,NSDL Payments Bank,Payments bank,72.22,77.96,20.24,1.8,1.28,77.92,NSDL Payments Bank Limited
+2026-01,33,Punjab and Sind Bank,Public sector bank,63.67,88.21,11.08,0.71,0.37,94.72,Punjab and Sind Bank
+2026-01,34,Tamilnad Mercantile Bank,Private sector bank,61.69,92.17,7.74,0.09,0.18,93.01,Tamilnad Mercantile Bank Limited
+2026-01,35,Ujjivan Small Finance Bank,Small finance bank,60.33,88.73,11.11,0.16,0.29,92.79,UJJIVAN SMALL FINANCE BANK LIMITED
+2026-01,36,City Union Bank,Private sector bank,60.03,91.53,8.42,0.05,0.17,99.82,City Union Bank
+2026-01,37,Rajasthan Marudhara Gramin Bank,Regional rural bank,57.4,84.87,13.13,1.99,0.58,87.29,Rajasthan Marudhara Gramin Bank
+2026-01,38,Kerala Gramin Bank,Regional rural bank,57,92.43,7.27,0.3,0.17,89.16,KERALA GRAMIN BANK
+2026-01,39,Slice Small Finance Bank,Small finance bank,56.48,95.04,4.84,0.11,0.29,90.38,Slice Small Finance Bank Limited
+2026-01,40,Karnataka Gramin Bank,Regional rural bank,55.87,87.39,11.59,1.02,0.35,59.51,Karnataka Gramin Bank
+2026-01,41,Telangana Grameena Bank,Regional rural bank,48.68,86.99,10.66,2.34,0.38,48.74,TELANGANA GRAMEENA BANK
+2026-01,42,Chaitanya Godavari Grameena Bank,Regional rural bank,43.44,89.52,9.69,0.8,0.26,69.21,CHAITANYA GODAVARI GRAMEENA BANK
+2026-01,43,Maharashtra Gramin Bank,Regional rural bank,41.15,83.7,14.61,1.69,0.29,42.54,Maharashtra Gramin Bank
+2026-01,44,ESAF Small Finance Bank,Small finance bank,37.02,95.45,3.92,0.63,0.18,78.32,ESAF SMALL FINANCE BANK LTD
+2026-01,45,Saraswat Co-operative Bank,Co-operative bank,33.06,94.18,5.56,0.27,0.09,89.22,Saraswat Co-operative Bank
+2026-01,46,DBS Bank India,Foreign bank,31.99,91.47,8.45,0.08,0.1,90.6,DBS Bank India Limited
+2026-01,47,RBL Bank,Private sector bank,31.06,91.64,7.8,0.56,0.08,85.01,RBL Bank Ltd.
+2026-01,48,Equitas Small Finance Bank,Small finance bank,29.41,89.89,10.09,0.02,0.11,98.52,EQUITAS SMALL FINANCE BANK
+2026-01,49,Sarva Haryana Gramin Bank,Regional rural bank,27.49,91,7.91,1.1,0.33,67.98,SARVA HARYANA GRAMIN BANK
+2026-01,50,One Mobikwik Systems,Other,24.65,99.95,0.05,0,,0,ONE MOBIKWIK SYSTEMS LIMITED
+2026-02,1,State Bank of India,Public sector bank,5518.02,92.24,7.73,0.04,21.1,98.31,State Bank of India
+2026-02,2,HDFC Bank,Private sector bank,1525.33,94.07,5.84,0.09,4.54,80.05,HDFC Bank Ltd.
+2026-02,3,Bank of Baroda,Public sector bank,1460.03,89.37,10.62,0.01,6.43,98.45,Bank of Baroda
+2026-02,4,Union Bank of India,Public sector bank,1285.21,91.21,8.79,0.01,4.61,94.6,Union Bank of India
+2026-02,5,Punjab National Bank,Public sector bank,1150.14,88.49,10.9,0.61,7.15,87.48,Punjab National Bank
+2026-02,6,Canara Bank,Public sector bank,1029.34,91.63,8.22,0.15,4.01,86.78,Canara Bank
+2026-02,7,Kotak Mahindra Bank,Private sector bank,1020.92,90.24,9.76,0,3.58,96.65,Kotak Mahindra Bank
+2026-02,8,Axis Bank,Private sector bank,934.11,94.09,5.91,0,2.35,96.48,Axis Bank Ltd.
+2026-02,9,India Post Payments Bank,Payments bank,769.03,82.05,17.36,0.59,5.83,92.78,INDIA POST PAYMENTS BANK LIMITED
+2026-02,10,Indian Bank,Public sector bank,703.41,90.72,9.27,0.01,2.47,95.96,Indian Bank
+2026-02,11,ICICI Bank,Private sector bank,691.15,95.5,4.5,0,1.34,95.44,ICICI Bank Ltd.
+2026-02,12,Airtel Payments Bank,Payments bank,680.62,77.78,21.97,0.25,5.28,89.92,Airtel Payments Bank Limited
+2026-02,13,Bank of India,Public sector bank,644.12,91.74,7.69,0.57,3.65,86.2,Bank Of India
+2026-02,14,Indian Overseas Bank,Public sector bank,369.12,91.71,8.19,0.09,1.44,90.98,Indian Overseas Bank
+2026-02,15,Central Bank of India,Public sector bank,357.01,88.96,10.24,0.8,2.44,77.2,Central Bank of India
+2026-02,16,UCO Bank,Public sector bank,298.32,87.95,11.84,0.21,1.53,85.27,UCO Bank
+2026-02,17,Federal Bank,Private sector bank,266.98,91.74,8.19,0.07,0.67,98.21,Federal Bank Ltd.
+2026-02,18,Fino Payments Bank,Payments bank,236.38,78.72,21.22,0.06,1.7,92.23,Fino Payments Bank Ltd.
+2026-02,19,Bank of Maharashtra,Public sector bank,229.72,92.28,7.71,0.01,0.73,91.34,Bank of Maharashtra
+2026-02,20,IndusInd Bank,Private sector bank,222.25,86.77,12.92,0.3,1.2,79.29,Indusind Bank Ltd.
+2026-02,21,IDBI Bank,Private sector bank,203.74,92.83,7.17,0,0.69,82.31,IDBI Bank Ltd.
+2026-02,22,Yes Bank,Private sector bank,154.27,90.79,9.15,0.06,0.36,91.66,Yes Bank Ltd.
+2026-02,23,Tri O Tech Solutions Private,Other,147.62,100,0,0,,0,Tri O Tech Solutions Private Limited
+2026-02,24,Karnataka Bank,Private sector bank,145.72,90.8,8.86,0.34,0.64,86.8,Karnataka Bank
+2026-02,25,IDFC Bank,Private sector bank,143.48,92.82,6.77,0.42,0.4,78.32,IDFC Bank Ltd.
+2026-02,26,Jammu and Kashmir Bank,Private sector bank,99.71,92.09,7.77,0.14,0.54,83.17,The Jammu & Kashmir Bank Limited
+2026-02,27,Karur Vysya Bank,Private sector bank,96.54,92.17,7.69,0.14,0.32,85.04,Karur Vysya Bank
+2026-02,28,Bandhan Bank,Private sector bank,92.43,94.94,4.8,0.25,0.55,88.1,BANDHAN BANK LIMITED
+2026-02,29,Jio Payments Bank,Payments bank,89.08,82.14,17.58,0.28,1.32,95.74,JIO PAYMENTS BANK LTD
+2026-02,30,AU Small Finance Bank,Small finance bank,81.88,88,12,0,0.42,52.09,AU small Finance Bank
+2026-02,31,South Indian Bank,Private sector bank,75.83,94.11,5.84,0.06,0.15,97.25,The South Indian Bank Limited
+2026-02,32,Baroda U.P. Bank,Regional rural bank,75.3,88.41,4.33,7.26,1.74,38.99,Baroda U.P. Bank
+2026-02,33,NSDL Payments Bank,Payments bank,68.12,74.79,20.33,4.88,1.45,69.67,NSDL Payments Bank Limited
+2026-02,34,Punjab and Sind Bank,Public sector bank,61.26,88.17,11.57,0.26,0.36,91.25,Punjab and Sind Bank
+2026-02,35,Slice Small Finance Bank,Small finance bank,60.71,95.03,4.97,0,0.26,92.54,Slice Small Finance Bank Limited
+2026-02,36,Tamilnad Mercantile Bank,Private sector bank,59.48,91.34,7.97,0.7,0.2,83.94,Tamilnad Mercantile Bank Limited
+2026-02,37,Ujjivan Small Finance Bank,Small finance bank,57.23,87.98,11.95,0.07,0.27,94.09,UJJIVAN SMALL FINANCE BANK LIMITED
+2026-02,38,City Union Bank,Private sector bank,57.07,91.46,8.34,0.2,0.17,99.8,City Union Bank
+2026-02,39,Rajasthan Marudhara Gramin Bank,Regional rural bank,56.22,84.8,13.35,1.86,0.58,76.17,Rajasthan Marudhara Gramin Bank
+2026-02,40,Karnataka Gramin Bank,Regional rural bank,53.13,87.04,11.51,1.45,0.27,71.7,Karnataka Gramin Bank
+2026-02,41,Kerala Gramin Bank,Regional rural bank,52.11,92.54,7.17,0.3,0.17,77.41,KERALA GRAMIN BANK
+2026-02,42,Telangana Grameena Bank,Regional rural bank,45.12,86.99,11.67,1.33,0.21,69.3,TELANGANA GRAMEENA BANK
+2026-02,43,Chaitanya Godavari Grameena Bank,Regional rural bank,41.7,86.75,11.64,1.61,0.34,48.07,CHAITANYA GODAVARI GRAMEENA BANK
+2026-02,44,Maharashtra Gramin Bank,Regional rural bank,38.34,83.03,15.54,1.43,0.24,51.88,Maharashtra Gramin Bank
+2026-02,45,ESAF Small Finance Bank,Small finance bank,34.11,96.13,3.61,0.26,0.13,96.43,ESAF SMALL FINANCE BANK LTD
+2026-02,46,RBL Bank,Private sector bank,31.46,92.52,7.07,0.41,0.12,59.65,RBL Bank Ltd.
+2026-02,47,Saraswat Co-operative Bank,Co-operative bank,30.91,94.12,5.51,0.37,0.1,80.1,Saraswat Co-operative Bank
+2026-02,48,DBS Bank India,Foreign bank,29.9,91.17,8.61,0.22,0.11,76.56,DBS Bank India Limited
+2026-02,49,Equitas Small Finance Bank,Small finance bank,27.51,89.61,10.37,0.02,0.1,97.24,EQUITAS SMALL FINANCE BANK
+2026-02,50,Sarva Haryana Gramin Bank,Regional rural bank,26.06,89.86,7.47,2.66,0.38,49.96,SARVA HARYANA GRAMIN BANK
+2026-03,1,State Bank of India,Public sector bank,6262.1028,91.97,7.87,0.16,21.46,98.75,State Bank Of India
+2026-03,2,HDFC Bank,Private sector bank,1703.5308,93.73,6.27,0,4.01,97.27,Hdfc Bank Ltd.
+2026-03,3,Bank of Baroda,Public sector bank,1649.2251,88.67,11.23,0.1,7.24,95.72,Bank Of Baroda
+2026-03,4,Union Bank of India,Public sector bank,1451.3705,90.62,9.17,0.2,5.5,84.64,Union Bank Of India
+2026-03,5,Punjab National Bank,Public sector bank,1301.504,88.51,11.35,0.13,7.22,97.79,Punjab National Bank
+2026-03,6,Canara Bank,Public sector bank,1160.953,91.33,8.49,0.19,4.46,87.34,Canara Bank
+2026-03,7,Kotak Mahindra Bank,Private sector bank,1134.2112,89.71,10.15,0.14,3.74,94.53,Kotak Mahindra Bank
+2026-03,8,Axis Bank,Private sector bank,1029.5812,93.65,6.35,0,2.47,98.87,Axis Bank Ltd.
+2026-03,9,India Post Payments Bank,Payments bank,884.144,83,16.81,0.19,6.49,92.88,India Post Payments Bank Limited
+2026-03,10,Indian Bank,Public sector bank,794.1199,90.07,9.8,0.12,2.7,73.06,Indian Bank
+2026-03,11,Airtel Payments Bank,Payments bank,787.2564,76.37,23.4,0.23,5.62,96.21,Airtel Payments Bank Limited
+2026-03,12,ICICI Bank,Private sector bank,768.3137,95.27,4.57,0.16,1.68,92.14,Icici Bank Ltd.
+2026-03,13,Bank of India,Public sector bank,725.9831,91.28,8.26,0.46,3.35,87.46,Bank Of India
+2026-03,14,Indian Overseas Bank,Public sector bank,417.7223,91.53,8.45,0.02,1.43,98.97,Indian Overseas Bank
+2026-03,15,Central Bank of India,Public sector bank,409.4957,88.5,10.61,0.89,2.59,79.93,Central Bank Of India
+2026-03,16,UCO Bank,Public sector bank,335.6564,87.36,12.56,0.08,1.49,95.48,Uco Bank
+2026-03,17,Federal Bank,Private sector bank,293.3716,91.03,8.88,0.09,0.67,99.8,Federal Bank Ltd.
+2026-03,18,Fino Payments Bank,Payments bank,275.2157,77.87,22.07,0.06,1.87,93.99,Fino Payments Bank Ltd.
+2026-03,19,Bank of Maharashtra,Public sector bank,260.3147,91.57,8.15,0.28,0.88,86.45,Bank Of Maharashtra
+2026-03,20,IndusInd Bank,Private sector bank,249.9136,86.24,13.59,0.17,1.2,83.1,Indusind Bank Ltd.
+2026-03,21,IDBI Bank,Private sector bank,228.4873,91.81,7.65,0.54,0.98,69.46,Idbi Bank Ltd.
+2026-03,22,Yes Bank,Private sector bank,167.3758,90.42,9.41,0.17,0.38,86.84,Yes Bank Ltd.
+2026-03,23,Tri O Tech Solutions Private,Other,166.6701,100,0,0,,0,Tri O Tech Solutions Private Limited
+2026-03,24,IDFC Bank,Private sector bank,163.6579,92.92,7.05,0.03,0.35,95.29,Idfc Bank Ltd.
+2026-03,25,Karnataka Bank,Private sector bank,163.5748,90.6,9.2,0.21,0.59,91.13,Karnataka Bank
+2026-03,26,Karur Vysya Bank,Private sector bank,108.1463,91.4,8.32,0.29,0.38,83.86,Karur Vysya Bank
+2026-03,27,Jammu and Kashmir Bank,Private sector bank,108.1269,91.55,8.2,0.25,0.6,80.75,The Jammu & Kashmir Bank Limited
+2026-03,28,Bandhan Bank,Private sector bank,102.1067,94.77,4.5,0.74,0.65,80.86,Bandhan Bank Limited
+2026-03,29,Jio Payments Bank,Payments bank,101.9668,80.8,18.89,0.3,1.49,98.74,Jio Payments Bank Ltd
+2026-03,30,AU Small Finance Bank,Small finance bank,92.4575,87.14,12.76,0.1,0.4,95.24,Au Small Finance Bank
+2026-03,31,Baroda U.P. Bank,Regional rural bank,90.1035,84.79,5.05,10.17,2.77,43.14,Baroda U.P. Bank
+2026-03,32,South Indian Bank,Private sector bank,84.2399,93.51,6.28,0.21,0.15,98.35,The South Indian Bank Limited
+2026-03,33,NSDL Payments Bank,Payments bank,78.5906,75.74,22.63,1.63,1.33,90.81,Nsdl Payments Bank Limited
+2026-03,34,Slice Small Finance Bank,Small finance bank,70.1678,93.96,5.77,0.27,0.29,88.41,Slice Small Finance Bank Limited(North East Small Finance Bank Limited)
+2026-03,35,Punjab and Sind Bank,Public sector bank,69.581,87.47,12.25,0.28,0.4,90.35,Punjab And Sind Bank
+2026-03,36,Tamilnad Mercantile Bank,Private sector bank,66.8154,91.41,8.05,0.54,0.19,90.27,Tamilnad Mercantile Bank Limited
+2026-03,37,Ujjivan Small Finance Bank,Small finance bank,64.2441,87.46,12.29,0.25,0.3,92.18,Ujjivan Small Finance Bank Limited
+2026-03,38,Rajasthan Marudhara Gramin Bank,Regional rural bank,64.1592,84.83,14.49,0.68,0.48,94.64,Rajasthan Marudhara Gramin Bank
+2026-03,39,City Union Bank,Private sector bank,62.4699,90.59,9.03,0.38,0.19,99.85,City Union Bank
+2026-03,40,Karnataka Gramin Bank,Regional rural bank,61.0133,88.01,10.86,1.14,0.36,55.12,Karnataka Gramin Bank
+2026-03,41,Kerala Gramin Bank,Regional rural bank,58.8421,93.23,6.54,0.23,0.16,89.49,Kerala Gramin Bank
+2026-03,42,Telangana Grameena Bank,Regional rural bank,52.644,86.27,11.89,1.84,0.17,90.28,Telangana Grameena Bank
+2026-03,43,Chaitanya Godavari Grameena Bank,Regional rural bank,49.6526,84.05,14.76,1.2,0.4,42.77,Chaitanya Godavari Grameena Bank
+2026-03,44,Maharashtra Gramin Bank,Regional rural bank,44.5068,81.31,15.23,3.46,0.35,37.78,Maharashtra Gramin Bank
+2026-03,45,ESAF Small Finance Bank,Small finance bank,38.0826,95.77,3.54,0.69,0.18,91.69,Esaf Small Finance Bank Ltd
+2026-03,46,RBL Bank,Private sector bank,35.7387,92.39,7.27,0.33,0.09,76.16,Rbl Bank Ltd.
+2026-03,47,Saraswat Co-operative Bank,Co-operative bank,34.679,93.65,5.83,0.52,0.12,74.63,Saraswat Co-Operative Bank
+2026-03,48,DBS Bank India,Foreign bank,33.0489,90.82,9.08,0.1,0.1,94.05,Dbs Bank India Limited
+2026-03,49,Equitas Small Finance Bank,Small finance bank,30.5189,88.84,11.07,0.09,0.11,94.56,Equitas Small Finance Bank
+2026-03,50,Sarva Haryana Gramin Bank,Regional rural bank,29.017,91.15,8.65,0.2,0.22,84.51,Sarva Haryana Gramin Bank
+2026-04,1,State Bank of India,Public sector bank,6183.11,91.57,8.25,0.17,17.72,96.68,State Bank Of India
+2026-04,2,HDFC Bank,Private sector bank,1669.79,93.68,6.28,0.05,3.64,96.15,Hdfc Bank Ltd.
+2026-04,3,Bank of Baroda,Public sector bank,1638.53,88.32,11.62,0.06,5.46,97.86,Bank Of Baroda
+2026-04,4,Union Bank of India,Public sector bank,1447.9,90.79,9.21,0,4.06,97.83,Union Bank Of India
+2026-04,5,Punjab National Bank,Public sector bank,1315.38,88.57,11.11,0.32,6.06,98.13,Punjab National Bank
+2026-04,6,Canara Bank,Public sector bank,1152.59,91.22,8.52,0.26,3.84,82.05,Canara Bank
+2026-04,7,Kotak Mahindra Bank,Private sector bank,1123.84,89.68,10.31,0.01,2.89,98.66,Kotak Mahindra Bank
+2026-04,8,Axis Bank,Private sector bank,1017.31,93.64,6.36,0.01,2.16,99.35,Axis Bank Ltd.
+2026-04,9,India Post Payments Bank,Payments bank,869.56,81.68,17.57,0.76,5.61,80.94,India Post Payments Bank Limited
+2026-04,10,Indian Bank,Public sector bank,783.67,89.65,10.27,0.08,2,17.92,Indian Bank
+2026-04,11,ICICI Bank,Private sector bank,775.63,95.61,4.39,0,1.29,98.57,Icici Bank Ltd.
+2026-04,12,Airtel Payments Bank,Payments bank,772.45,74.38,25.28,0.34,4.05,99.84,Airtel Payments Bank Limited
+2026-04,13,Bank of India,Public sector bank,712.52,91.33,8.63,0.04,0.85,1.08,Bank Of India
+2026-04,14,Indian Overseas Bank,Public sector bank,412.91,91.14,8.76,0.1,1.4,92.92,Indian Overseas Bank
+2026-04,15,Central Bank of India,Public sector bank,408.62,87.14,11.47,1.39,2.56,72.51,Central Bank Of India
+2026-04,16,UCO Bank,Public sector bank,329.07,86.58,13.27,0.15,1.39,78.64,Uco Bank
+2026-04,17,Federal Bank,Private sector bank,288.29,90.93,9.02,0.05,0.58,99.57,Federal Bank Ltd.
+2026-04,18,Fino Payments Bank,Payments bank,268.5,77.64,22.14,0.22,1.57,88.32,Fino Payments Bank Ltd.
+2026-04,19,Bank of Maharashtra,Public sector bank,259.61,90.76,9.09,0.15,0.78,86.62,Bank Of Maharashtra
+2026-04,20,IndusInd Bank,Private sector bank,248.08,85.99,13.9,0.11,0.88,98.55,Indusind Bank Ltd.
+2026-04,21,IDBI Bank,Private sector bank,226.76,91.74,8.15,0.11,0.66,92.75,Idbi Bank Ltd.
+2026-04,22,Tri O Tech Solutions Private,Other,180.33,100,0,0,,0,Tri O Tech Solutions Private Limited
+2026-04,23,Yes Bank,Private sector bank,169.52,91.08,8.75,0.17,0.33,86.69,Yes Bank Ltd.
+2026-04,24,Karnataka Bank,Private sector bank,161.94,90.54,9.39,0.07,0.43,89.82,Karnataka Bank
+2026-04,25,IDFC Bank,Private sector bank,143.99,91.88,8.08,0.04,0.32,92.77,Idfc Bank Ltd.
+2026-04,26,Jammu and Kashmir Bank,Private sector bank,116.59,92.08,7.88,0.04,0.42,81.84,The Jammu & Kashmir Bank Limited
+2026-04,27,Karur Vysya Bank,Private sector bank,104.46,92.28,7.53,0.2,0.29,82.05,Karur Vysya Bank
+2026-04,28,Jio Payments Bank,Payments bank,102.39,80.65,18.91,0.45,1.18,96.83,Jio Payments Bank Ltd
+2026-04,29,Bandhan Bank,Private sector bank,100.26,94.9,4.67,0.42,0.48,98.22,Bandhan Bank Limited
+2026-04,30,AU Small Finance Bank,Small finance bank,89.99,86.59,12.79,0.62,0.34,89.3,Au Small Finance Bank
+2026-04,31,Baroda U.P. Bank,Regional rural bank,85.89,91.18,5.48,3.33,1.18,51.78,Baroda U.P. Bank
+2026-04,32,South Indian Bank,Private sector bank,81.23,93.59,6.27,0.14,0.13,97.25,The South Indian Bank Limited
+2026-04,33,NSDL Payments Bank,Payments bank,80.35,73.05,23.28,3.67,1.32,84.35,Nsdl Payments Bank Limited
+2026-04,34,Slice Small Finance Bank,Small finance bank,76.91,94.23,5.67,0.1,0.24,92.65,Slice Small Finance Bank Limited
+2026-04,35,Punjab and Sind Bank,Public sector bank,69.04,87.12,12.59,0.29,0.34,89.62,Punjab And Sind Bank
+2026-04,36,Rajasthan Marudhara Gramin Bank,Regional rural bank,65.75,79.61,14.36,6.03,0.45,70.27,Rajasthan Marudhara Gramin Bank
+2026-04,37,Tamilnad Mercantile Bank,Private sector bank,64.04,91.45,8.25,0.3,0.14,94.33,Tamilnad Mercantile Bank Limited
+2026-04,38,Ujjivan Small Finance Bank,Small finance bank,63.65,86.48,12.78,0.75,0.27,82.49,Ujjivan Small Finance Bank Limited
+2026-04,39,Karnataka Gramin Bank,Regional rural bank,61.4,85.98,11.44,2.58,0.66,29.74,Karnataka Gramin Bank
+2026-04,40,City Union Bank,Private sector bank,60.88,91.38,8.35,0.27,0.13,99.75,City Union Bank
+2026-04,41,Kerala Gramin Bank,Regional rural bank,57.67,92.76,6.84,0.41,0.18,73.75,Kerala Gramin Bank
+2026-04,42,Telangana Grameena Bank,Regional rural bank,53.21,85.61,11.3,3.09,0.16,85.05,Telangana Grameena Bank
+2026-04,43,Chaitanya Godavari Grameena Bank,Regional rural bank,48.58,86.3,12.67,1.03,0.31,49.89,Chaitanya Godavari Grameena Bank
+2026-04,44,Maharashtra Gramin Bank,Regional rural bank,44.54,83.24,15.59,1.17,0.19,59.45,Maharashtra Gramin Bank
+2026-04,45,ESAF Small Finance Bank,Small finance bank,36.72,94.62,3.69,1.69,0.22,78.64,Esaf Small Finance Bank Ltd
+2026-04,46,Saraswat Co-operative Bank,Co-operative bank,34.24,93.48,5.89,0.63,0.11,68.64,Saraswat Co-Operative Bank
+2026-04,47,DBS Bank India,Foreign bank,31.89,91.08,8.72,0.2,0.08,100,Dbs Bank India Limited
+2026-04,48,RBL Bank,Private sector bank,30.92,90.41,8.98,0.61,0.09,71.52,Rbl Bank Ltd.
+2026-04,49,Equitas Small Finance Bank,Small finance bank,29.77,88.92,11.02,0.06,0.08,95.36,Equitas Small Finance Bank
+2026-04,50,One Mobikwik Systems,Other,29.23,100,0,0,,0,One Mobikwik Systems Limited
+2026-05,1,State Bank of India,Public sector bank,6439.49,91.18,8.65,0.17,20.28,97.96,State Bank Of India
+2026-05,2,HDFC Bank,Private sector bank,1735.66,93.43,6.55,0.02,3.9,96.54,Hdfc Bank Ltd.
+2026-05,3,Bank of Baroda,Public sector bank,1713.53,87.84,12.09,0.07,6.31,97.6,Bank Of Baroda
+2026-05,4,Union Bank of India,Public sector bank,1508.82,90.47,9.52,0.01,4.66,97.92,Union Bank Of India
+2026-05,5,Punjab National Bank,Public sector bank,1397.83,88.6,10.54,0.87,9.92,74.84,Punjab National Bank
+2026-05,6,Canara Bank,Public sector bank,1205.08,90.95,8.95,0.09,4.2,90.67,Canara Bank
+2026-05,7,Kotak Mahindra Bank,Private sector bank,1164.23,89.3,10.7,0.01,3.32,98.05,Kotak Mahindra Bank
+2026-05,8,Axis Bank,Private sector bank,1056.95,93.43,6.56,0.01,2.4,99.77,Axis Bank Ltd.
+2026-05,9,India Post Payments Bank,Payments bank,895.96,81.48,18.1,0.42,5.65,92.35,India Post Payments Bank Limited
+2026-05,10,Indian Bank,Public sector bank,804.65,86.16,13.32,0.52,3.42,65.49,Indian Bank
+2026-05,11,ICICI Bank,Private sector bank,795.41,95.4,4.58,0.02,1.45,96.38,Icici Bank Ltd.
+2026-05,12,Airtel Payments Bank,Payments bank,771.76,73.99,25.73,0.28,4.57,93.47,Airtel Payments Bank Limited
+2026-05,13,Bank of India,Public sector bank,749.48,91.15,8.8,0.05,2.86,92.37,Bank Of India
+2026-05,14,Indian Overseas Bank,Public sector bank,437.45,90.73,9.25,0.02,1.52,98.78,Indian Overseas Bank
+2026-05,15,Central Bank of India,Public sector bank,429.9,86.54,11.91,1.54,2.9,74.49,Central Bank Of India
+2026-05,16,UCO Bank,Public sector bank,343.09,87.65,12.29,0.06,1.4,95.09,Uco Bank
+2026-05,17,Federal Bank,Private sector bank,300.98,90.58,9.38,0.04,0.72,97.95,Federal Bank Ltd.
+2026-05,18,Fino Payments Bank,Payments bank,286.37,76.41,23.09,0.5,1.92,90.48,Fino Payments Bank Ltd.
+2026-05,19,Bank of Maharashtra,Public sector bank,263.89,90.82,8.87,0.31,0.84,85.93,Bank Of Maharashtra
+2026-05,20,IndusInd Bank,Private sector bank,258.24,85.37,14.55,0.08,1.18,80.81,Indusind Bank Ltd.
+2026-05,21,IDBI Bank,Private sector bank,234.77,90.84,8.39,0.77,1.07,61.05,Idbi Bank Ltd.
+2026-05,22,Tri O Tech Solutions Private,Other,194.3,100,0,0,,0,Tri O Tech Solutions Private Limited
+2026-05,23,Yes Bank,Private sector bank,175.62,92.12,7.75,0.13,0.35,87.56,Yes Bank Ltd.
+2026-05,24,Karnataka Bank,Private sector bank,167.31,90.05,9.74,0.21,0.6,78.38,Karnataka Bank
+2026-05,25,IDFC Bank,Private sector bank,167.07,92.45,7.53,0.03,0.34,92.84,Idfc Bank Ltd.
+2026-05,26,Jammu and Kashmir Bank,Private sector bank,126.89,92.45,7.5,0.05,0.46,90.74,The Jammu & Kashmir Bank Limited
+2026-05,27,Karur Vysya Bank,Private sector bank,109.01,92.42,7.4,0.18,0.36,88.11,Karur Vysya Bank
+2026-05,28,Jio Payments Bank,Payments bank,106.77,80.78,19.07,0.14,1.28,99.19,Jio Payments Bank Ltd
+2026-05,29,Bandhan Bank,Private sector bank,101.98,93.76,5.3,0.93,0.66,29.16,Bandhan Bank Limited
+2026-05,30,AU Small Finance Bank,Small finance bank,95.59,86.14,13.66,0.2,0.4,85.3,Au Small Finance Bank
+2026-05,31,Baroda U.P. Bank,Regional rural bank,92.52,89.42,5.67,4.91,1.57,49.12,Baroda U.P. Bank
+2026-05,32,Slice Small Finance Bank,Small finance bank,85.94,94,5.93,0.07,0.28,95.9,Slice Small Finance Bank Limited
+2026-05,33,South Indian Bank,Private sector bank,85.44,93.16,6.45,0.39,0.16,98.2,The South Indian Bank Limited
+2026-05,34,NSDL Payments Bank,Payments bank,84.08,73.85,25.77,0.39,1.06,95.45,Nsdl Payments Bank Limited
+2026-05,35,Punjab and Sind Bank,Public sector bank,73.48,87.01,12.63,0.37,0.4,86.12,Punjab And Sind Bank
+2026-05,36,Rajasthan Marudhara Gramin Bank,Regional rural bank,67.91,84.03,15.26,0.71,0.42,91.26,Rajasthan Marudhara Gramin Bank
+2026-05,37,Tamilnad Mercantile Bank,Private sector bank,67.33,90.84,8.44,0.72,0.22,88.17,Tamilnad Mercantile Bank Limited
+2026-05,38,Ujjivan Small Finance Bank,Small finance bank,66.55,86.03,13.73,0.23,0.28,92.89,Ujjivan Small Finance Bank Limited
+2026-05,39,City Union Bank,Private sector bank,63.65,91.5,8.45,0.05,0.16,99.68,City Union Bank
+2026-05,40,Karnataka Gramin Bank,Regional rural bank,63.58,86.81,11.5,1.69,0.52,39.42,Karnataka Gramin Bank
+2026-05,41,Kerala Gramin Bank,Regional rural bank,61.29,92.72,6.98,0.3,0.2,79.55,Kerala Gramin Bank
+2026-05,42,Telangana Grameena Bank,Regional rural bank,54.81,86.71,11.72,1.57,0.31,47.99,Telangana Grameena Bank
+2026-05,43,Chaitanya Godavari Grameena Bank,Regional rural bank,50.14,88.36,11,0.64,0.21,77.23,Chaitanya Godavari Grameena Bank
+2026-05,44,Maharashtra Gramin Bank,Regional rural bank,46.28,83.38,15.54,1.08,0.19,60.34,Maharashtra Gramin Bank
+2026-05,45,ESAF Small Finance Bank,Small finance bank,38.36,95.1,3.4,1.5,0.19,66.09,Esaf Small Finance Bank Ltd
+2026-05,46,Saraswat Co-operative Bank,Co-operative bank,35.29,92.46,6.54,1,0.15,58.76,Saraswat Co-Operative Bank
+2026-05,47,Sarva Haryana Gramin Bank,Regional rural bank,32.85,84.69,14.23,1.08,0.22,79.48,Sarva Haryana Gramin Bank
+2026-05,48,DBS Bank India,Foreign bank,32.61,90.71,9.21,0.08,0.1,92.92,Dbs Bank India Limited
+2026-05,49,Equitas Small Finance Bank,Small finance bank,30.79,88.2,11.48,0.32,0.11,86.46,Equitas Small Finance Bank
+2026-05,50,One Mobikwik Systems,Other,29.58,100,0,0,,0,One Mobikwik Systems Limited
+2026-06,1,State Bank of India,Public sector bank,6316.4132,91.07,8.68,0.24,21.46,98.75,State Bank of India
+2026-06,2,Bank of Baroda,Public sector bank,1693.24,86.69,12.73,0.59,7.24,95.72,Bank of Baroda
+2026-06,3,HDFC Bank,Private sector bank,1674.9064,93.23,6.76,0.01,4.01,97.27,HDFC Bank Ltd.
+2026-06,4,Union Bank of India,Public sector bank,1482.2567,90.03,9.86,0.12,5.5,84.64,Union Bank of India
+2026-06,5,Punjab National Bank,Public sector bank,1386.9635,88.52,10.64,0.85,7.22,97.79,Punjab National Bank
+2026-06,6,Canara Bank,Public sector bank,1184.4795,90.72,9.12,0.15,4.46,87.34,Canara Bank
+2026-06,7,Kotak Mahindra Bank,Private sector bank,1134.437,88.99,11,0.01,3.74,94.53,Kotak Mahindra Bank
+2026-06,8,Axis Bank,Private sector bank,1027.1672,93.24,6.75,0.01,2.47,98.87,Axis Bank Ltd.
+2026-06,9,India Post Payments Bank,Payments bank,880.5518,82,17.95,0.06,6.49,92.88,India Post Payments Bank Limited
+2026-06,10,Indian Bank,Public sector bank,783.2582,88.52,11.25,0.23,2.7,73.06,Indian Bank
+2026-06,11,ICICI Bank,Private sector bank,766.1084,95.22,4.74,0.04,1.68,92.14,ICICI Bank Ltd.
+2026-06,12,Airtel Payments Bank,Payments bank,743.4257,73.99,25.85,0.17,5.62,96.21,Airtel Payments Bank Limited
+2026-06,13,Bank of India,Public sector bank,736.0144,90.73,8.96,0.31,3.35,87.46,Bank Of India
+2026-06,14,Indian Overseas Bank,Public sector bank,439.7679,89.55,9.42,1.03,1.43,98.97,Indian Overseas Bank
+2026-06,15,Central Bank of India,Public sector bank,427.3671,87.59,11.73,0.68,2.59,79.93,Central Bank of India
+2026-06,16,UCO Bank,Public sector bank,341.951,87.57,12.34,0.09,1.49,95.48,UCO Bank
+2026-06,17,Federal Bank,Private sector bank,291.7492,89.92,10.04,0.03,0.67,99.8,Federal Bank Ltd.
+2026-06,18,Fino Payments Bank,Payments bank,279.6692,76.13,23.33,0.54,1.87,93.99,Fino Payments Bank Ltd.
+2026-06,19,Bank of Maharashtra,Public sector bank,258.3646,90.7,8.96,0.33,0.88,86.45,Bank of Maharashtra
+2026-06,20,IndusInd Bank,Private sector bank,254.4995,85.11,14.82,0.07,1.2,83.1,Indusind Bank Ltd.
+2026-06,21,IDBI Bank,Private sector bank,229.4325,91.3,8.55,0.15,0.98,69.46,IDBI Bank Ltd.
+2026-06,22,Tri O Tech Solutions Private,Other,192.3529,100,0,0,,0,Tri O Tech Solutions Private Limited
+2026-06,23,Yes Bank,Private sector bank,169.8762,91.98,7.85,0.17,0.38,86.84,Yes Bank Ltd.
+2026-06,24,IDFC Bank,Private sector bank,164.3145,92.53,7.42,0.05,0.35,95.29,IDFC Bank Ltd.
+2026-06,25,Karnataka Bank,Private sector bank,162.6799,90.01,9.93,0.05,0.59,91.13,Karnataka Bank
+2026-06,26,Jammu and Kashmir Bank,Private sector bank,121.6462,91.93,7.97,0.1,0.6,80.8,The Jammu & Kashmir Bank Limited
+2026-06,27,Karur Vysya Bank,Private sector bank,108.7544,92.38,7.46,0.16,0.38,83.86,Karur Vysya Bank
+2026-06,28,Jio Payments Bank,Payments bank,102.7638,78.3,21.57,0.14,1.49,98.74,JIO PAYMENTS BANK LTD
+2026-06,29,Bandhan Bank,Private sector bank,100.6341,94.25,5.58,0.17,0.65,80.86,BANDHAN BANK LIMITED
+2026-06,30,AU Small Finance Bank,Small finance bank,94.6128,86.13,13.65,0.23,0.4,95.24,AU small Finance Bank
+2026-06,31,Baroda U.P. Bank,Regional rural bank,93.8098,89.93,6.43,3.65,2.77,43.14,Baroda U.P. Bank
+2026-06,32,North East Small Finance Bank,Small finance bank,90.5457,94.25,5.71,0.04,0.29,88.41,North East Small Finance Bank Ltd
+2026-06,33,South Indian Bank,Private sector bank,84.0234,93.25,6.67,0.08,0.15,98.35,The South Indian Bank Limited
+2026-06,34,NSDL Payments Bank,Payments bank,81.7735,75.17,23.96,0.87,1.33,90.81,NSDL Payments Bank Limited
+2026-06,35,Punjab and Sind Bank,Public sector bank,72.3127,84.08,12.81,3.11,0.4,90.35,Punjab and Sind Bank
+2026-06,36,Rajasthan Marudhara Gramin Bank,Regional rural bank,69.8163,83.28,15.2,1.52,0.48,94.64,Rajasthan Marudhara Gramin Bank
+2026-06,37,Tamilnad Mercantile Bank,Private sector bank,67.9144,90.39,8.49,1.12,0.19,90.27,Tamilnad Mercantile Bank Limited
+2026-06,38,Ujjivan Small Finance Bank,Small finance bank,65.2655,86.18,13.51,0.31,0.3,92.18,UJJIVAN SMALL FINANCE BANK LIMITED
+2026-06,39,City Union Bank,Private sector bank,63.4192,91.38,8.42,0.2,0.19,99.85,City Union Bank
+2026-06,40,Karnataka Gramin Bank,Regional rural bank,62.3158,87.17,11.42,1.42,0.36,55.12,Karnataka Gramin Bank
+2026-06,41,Kerala Gramin Bank,Regional rural bank,61.2022,91.97,7.1,0.92,0.16,89.49,KERALA GRAMIN BANK
+2026-06,42,Telangana Grameena Bank,Regional rural bank,57.8964,79.86,14.07,6.07,0.17,90.28,TELANGANA GRAMEENA BANK
+2026-06,43,Chaitanya Godavari Grameena Bank,Regional rural bank,51.0352,88.65,11.22,0.14,0.4,42.77,CHAITANYA GODAVARI GRAMEENA BANK
+2026-06,44,Maharashtra Gramin Bank,Regional rural bank,44.4749,81.9,15.1,3,0.35,37.78,Maharashtra Gramin Bank
+2026-06,45,ESAF Small Finance Bank,Small finance bank,37.6489,94.55,3.42,2.03,0.18,91.69,ESAF SMALL FINANCE BANK LTD
+2026-06,46,Saraswat Co-operative Bank,Co-operative bank,34.5063,92.58,6.34,1.08,0.12,74.63,Saraswat Co-operative Bank
+2026-06,47,DBS Bank India,Foreign bank,31.844,90.61,9.33,0.05,0.1,94.05,DBS Bank India Limited
+2026-06,48,Sarva Haryana Gramin Bank,Regional rural bank,30.9882,88.74,9.62,1.64,0.22,84.51,SARVA HARYANA GRAMIN BANK
+2026-06,49,Equitas Small Finance Bank,Small finance bank,29.9921,87.82,11.73,0.45,0.11,94.56,EQUITAS SMALL FINANCE BANK
+2026-06,50,One Mobikwik Systems,Other,27.6309,100,0,0,,0,One Mobikwik Systems Limited
+2026-07,1,State Bank of India,Public sector bank,6622.0222,90.29,9.02,0.68,21.1312,94.89,State Bank of India
+2026-07,2,Bank of Baroda,Public sector bank,1774.4292,85.83,13.95,0.22,6.9265,92.49,Bank of Baroda
+2026-07,3,HDFC Bank,Private sector bank,1737.2164,93,6.99,0.01,3.9897,97.89,HDFC Bank Ltd.
+2026-07,4,Union Bank of India,Public sector bank,1544.2259,89.6,10.39,0.01,5.468,89.35,Union Bank of India
+2026-07,5,Punjab National Bank,Public sector bank,1470.1204,88.2,11.1,0.7,10.411,79.22,Punjab National Bank
+2026-07,6,Canara Bank,Public sector bank,1251.608,90.48,9.28,0.24,4.518,86.52,Canara Bank
+2026-07,7,Kotak Mahindra Bank,Private sector bank,1173.9856,88.69,11.27,0.03,3.5058,95.15,Kotak Mahindra Bank
+2026-07,8,Axis Bank,Private sector bank,1056.5944,92.94,7.05,0,2.4893,99.07,Axis Bank Ltd.
+2026-07,9,India Post Payments Bank,Payments bank,923.9135,80.82,18.85,0.34,6.6657,94.79,India Post Payments Bank Limited
+2026-07,10,Indian Bank,Public sector bank,839.9758,88.54,11.4,0.06,2.7144,96.94,Indian Bank
+2026-07,11,ICICI Bank,Private sector bank,794.7112,94.95,4.88,0.17,1.9686,89.57,ICICI Bank Ltd.
+2026-07,12,Airtel Payments Bank,Payments bank,789.122,72.56,26.97,0.47,5.0371,88.88,Airtel Payments Bank Limited
+2026-07,13,Bank of India,Public sector bank,764.09,89.98,9.34,0.68,3.7162,77.17,Bank of India
+2026-07,14,Indian Overseas Bank,Public sector bank,466.8031,90.18,9.74,0.08,1.7341,91.66,Indian Overseas Bank
+2026-07,15,Central Bank of India,Public sector bank,453.7749,86.12,12.25,1.63,3.394,69.02,Central Bank of India
+2026-07,16,UCO Bank,Public sector bank,359.2256,87.06,12.86,0.09,1.5974,94.96,Uco Bank
+2026-07,17,Federal Bank,Private sector bank,305.6596,89.93,9.98,0.09,0.7529,98.78,Federal Bank Ltd.
+2026-07,18,Fino Payments Bank,Payments bank,294.3764,76.13,23.64,0.23,2.6867,80.85,Fino Payments Bank Ltd.
+2026-07,19,IndusInd Bank,Private sector bank,267.2702,84.68,14.93,0.39,1.4385,77.18,Indusind Bank Ltd.
+2026-07,20,Bank of Maharashtra,Public sector bank,263.6283,89.71,10.27,0.02,0.804,96.13,Bank of Maharashtra
+2026-07,21,IDBI Bank,Private sector bank,235.9944,89.98,9.18,0.85,1.1069,60.2,IDBI Bank Ltd.
+2026-07,22,Tri O Tech Solutions Private,Other,202.8811,100,0,0,,0,Tri O Tech Solutions Private Limited
+2026-07,23,Yes Bank,Private sector bank,178.4737,91.91,7.95,0.14,0.3665,87.7,Yes Bank Ltd.
+2026-07,24,IDFC Bank,Private sector bank,178.3656,92.65,7.3,0.05,0.3614,89.75,IDFC Bank Ltd.
+2026-07,25,Karnataka Bank,Private sector bank,168.2375,89.28,10.54,0.18,0.426,93.23,Karnataka Bank
+2026-07,26,Jammu and Kashmir Bank,Private sector bank,129.4588,92.09,7.72,0.19,0.5249,76.47,The Jammu & Kashmir Bank Limited
+2026-07,27,Karur Vysya Bank,Private sector bank,115.2166,92.32,7.51,0.17,0.368,91.88,Karur Vysya Bank
+2026-07,28,Bandhan Bank,Private sector bank,107.1233,93.41,6.2,0.4,0.6262,45.8,Bandhan Bank Limited
+2026-07,29,Jio Payments Bank,Payments bank,104.7089,75.73,24.17,0.1,1.2084,99.26,Jio Payments Bank Ltd
+2026-07,30,Baroda U.P. Bank,Regional rural bank,101.399,90.17,7.88,1.95,1.1971,67.94,Baroda U.P. Bank
+2026-07,31,AU Small Finance Bank,Small finance bank,100.425,85.69,14.09,0.22,0.4265,88.31,AU Small Finance Bank
+2026-07,32,Slice Small Finance Bank,Small finance bank,99.9232,94.09,5.8,0.11,0.3203,98.25,Slice Small Finance Bank Limited
+2026-07,33,South Indian Bank,Private sector bank,89.3677,92.65,7.25,0.1,0.1874,98.98,The South Indian Bank Limited
+2026-07,34,NSDL Payments Bank,Payments bank,86.464,74.94,24.53,0.53,1.2856,91.94,NSDL Payments Bank Limited
+2026-07,35,Punjab and Sind Bank,Public sector bank,74.6337,86.27,13.24,0.49,0.4152,84.62,Punjab And Sind Bank
+2026-07,36,Rajasthan Marudhara Gramin Bank,Regional rural bank,74.2394,79.34,15.03,5.63,0.711,60.59,Rajasthan Marudhara Gramin Bank
+2026-07,37,Tamilnad Mercantile Bank,Private sector bank,71.616,90.32,8.67,1.01,0.2104,84.82,Tamilnad Mercantile Bank Limited
+2026-07,38,Ujjivan Small Finance Bank,Small finance bank,68.947,85.65,14.01,0.33,0.3214,85.24,Ujjivan Small Finance Bank Limited
+2026-07,39,City Union Bank,Private sector bank,67.169,91.24,8.59,0.17,0.1504,98.82,City Union Bank
+2026-07,40,Kerala Gramin Bank,Regional rural bank,65.992,92.44,7.31,0.25,0.2545,84.11,Kerala Gramin Bank
+2026-07,41,Karnataka Gramin Bank,Regional rural bank,65.7261,87.53,12.06,0.41,0.3746,62.64,Karnataka Gramin Bank
+2026-07,42,Telangana Grameena Bank,Regional rural bank,60.0354,81.18,15.02,3.8,0.5769,32.86,Telangana Grameena Bank
+2026-07,43,Chaitanya Godavari Grameena Bank,Regional rural bank,55.3001,88.44,11.45,0.11,0.2055,94.77,Chaitanya Godavari Grameena Bank
+2026-07,44,Maharashtra Gramin Bank,Regional rural bank,44.7475,82.98,15.52,1.5,0.2263,55.85,Maharashtra Gramin Bank
+2026-07,45,ESAF Small Finance Bank,Small finance bank,38.8775,94.59,4.53,0.88,0.1699,83.06,Esaf Small Finance Bank Ltd
+2026-07,46,Saraswat Co-operative Bank,Co-operative bank,34.5287,92.66,6.7,0.64,0.1201,77.35,Saraswat Co-Operative Bank
+2026-07,47,DBS Bank India,Foreign bank,32.9144,90.27,9.53,0.19,0.0953,94.18,Dbs Bank India Limited
+2026-07,48,Sarva Haryana Gramin Bank,Regional rural bank,32.5541,87.84,11.89,0.27,0.1887,92.62,Sarva Haryana Gramin Bank
+2026-07,49,Equitas Small Finance Bank,Small finance bank,30.911,87.97,11.95,0.08,0.1134,82.74,Equitas Small Finance Bank
+2026-07,50,One Mobikwik Systems,Other,28.8161,100,0,0,,0,One Mobikwik Systems Limited
+2026-08,1,State Bank of India,Public sector bank,6845.8422,90.78,9.11,0.1,18.3272,96.6,State Bank of India
+2026-08,2,Bank of Baroda,Public sector bank,1831.4263,86.18,13.79,0.04,5.3751,95.15,Bank of Baroda
+2026-08,3,HDFC Bank,Private sector bank,1786.3281,93.07,6.93,0,3.1442,100,HDFC Bank Ltd.
+2026-08,4,Union Bank of India,Public sector bank,1601.8329,89.49,10.32,0.2,5.1285,80.39,Union Bank of India
+2026-08,5,Punjab National Bank,Public sector bank,1539.5391,88.81,11.08,0.11,8.9385,93.39,Punjab National Bank
+2026-08,6,Canara Bank,Public sector bank,1282.8864,90.23,9.12,0.65,4.4747,79.63,Canara Bank
+2026-08,7,Kotak Mahindra Bank,Private sector bank,1213.9602,88.72,11.26,0.02,0.1915,2.88,Kotak Mahindra Bank
+2026-08,8,Axis Bank,Private sector bank,1071.0729,92.81,7.19,0,2.1611,93.93,Axis Bank Ltd.
+2026-08,9,India Post Payments Bank,Payments bank,950.2348,81.42,18.44,0.13,6.3089,96.28,India Post Payments Bank Limited
+2026-08,10,Indian Bank,Public sector bank,868.942,88.19,11.47,0.34,3.0366,91.66,Indian Bank
+2026-08,11,ICICI Bank,Private sector bank,829.389,95.14,4.83,0.03,0.083,1.73,ICICI Bank Ltd.
+2026-08,12,Airtel Payments Bank,Payments bank,804.8753,73.3,26.58,0.12,4.2616,95.81,Airtel Payments Bank Limited
+2026-08,13,Bank of India,Public sector bank,791.9345,90.62,9.26,0.12,2.8385,89.18,Bank Of India
+2026-08,14,Indian Overseas Bank,Public sector bank,483.833,90.29,9.65,0.06,1.8176,90.19,Indian Overseas Bank
+2026-08,15,Central Bank of India,Public sector bank,478.28,84.06,13.6,2.34,5.1736,55.15,Central Bank of India
+2026-08,16,UCO Bank,Public sector bank,373.5054,87.38,12.49,0.14,1.5577,90.34,UCO Bank
+2026-08,17,Federal Bank,Private sector bank,312.6037,89.64,9.8,0.55,0.712,93.6,Federal Bank Ltd.
+2026-08,18,Fino Payments Bank,Payments bank,303.4698,76.37,23.28,0.35,0.0639,8.86,Fino Payments Bank Ltd.
+2026-08,19,IndusInd Bank,Private sector bank,275.9436,84.64,15.02,0.34,1.2981,73.32,Indusind Bank Ltd.
+2026-08,20,Bank of Maharashtra,Public sector bank,274.2339,90.49,9.45,0.06,0.8185,88.71,Bank of Maharashtra
+2026-08,21,IDBI Bank,Private sector bank,243.2369,90.59,9.21,0.19,0.6552,85.71,IDBI Bank Ltd.
+2026-08,22,Tri O Tech Solutions Private,Other,219.4894,100,0,0,,0,Tri O Tech Solutions Private Limited
+2026-08,23,IDFC Bank,Private sector bank,180.5582,92.63,7.34,0.03,0.3012,89.79,IDFC Bank Ltd.
+2026-08,24,Yes Bank,Private sector bank,178.1732,92.02,7.88,0.1,0.2956,90.23,Yes Bank Ltd.
+2026-08,25,Karnataka Bank,Private sector bank,171.8219,89.3,10.56,0.14,0.3885,84.7,Karnataka Bank Ltd.
+2026-08,26,Jammu and Kashmir Bank,Private sector bank,134.1605,92.34,7.57,0.08,0.4166,83.59,The Jammu & Kashmir Bank Limited
+2026-08,27,Karur Vysya Bank,Private sector bank,117.0806,92.19,7.61,0.2,0.333,83.9,Karur Vysya Bank
+2026-08,28,Slice Small Finance Bank,Small finance bank,111.8532,94.25,5.72,0.03,0.3246,100,slice Small Finance Bank Limited
+2026-08,29,Bandhan Bank,Private sector bank,110.4168,92.71,6.7,0.59,0.287,0.79,Bandhan Bank Limited
+2026-08,30,Baroda U.P. Bank,Regional rural bank,109.6719,88.6,8.96,2.44,1.3983,58.86,Baroda U.P. Bank
+2026-08,31,AU Small Finance Bank,Small finance bank,104.43,85.48,14.44,0.08,0.3165,100,AU small Finance Bank
+2026-08,32,Jio Payments Bank,Payments bank,101.65,78.02,21.64,0.34,1.219,98.65,Jio Payments Bank Ltd
+2026-08,33,South Indian Bank,Private sector bank,91.4507,92.98,6.84,0.18,0.188,81.59,The South Indian Bank Limited
+2026-08,34,NSDL Payments Bank,Payments bank,85.0565,75.87,22.96,1.17,1.2511,84.1,NSDL Payments Bank Limited
+2026-08,35,Rajasthan Marudhara Gramin Bank,Regional rural bank,78.4634,83.38,15.44,1.18,0.586,39.28,Rajasthan Marudhara Gramin Bank
+2026-08,36,Punjab and Sind Bank,Public sector bank,76.9388,85.18,12.88,1.95,0.6964,55.94,Punjab and Sind Bank
+2026-08,37,Tamilnad Mercantile Bank,Private sector bank,72.5412,90.91,8.73,0.36,0.1611,85.75,Tamilnad Mercantile Bank Limited
+2026-08,38,Ujjivan Small Finance Bank,Small finance bank,70.3483,85.77,14.02,0.21,0.2167,100,Ujjivan Small Finance Bank Limited
+2026-08,39,Kerala Gramin Bank,Regional rural bank,68.6142,91.87,7.29,0.84,0.0931,0.08,Kerala Gramin Bank
+2026-08,40,City Union Bank,Private sector bank,67.9532,91.23,8.7,0.07,0.0045,14.34,City Union Bank
+2026-08,41,Karnataka Gramin Bank,Regional rural bank,67.3306,87.91,11.86,0.23,0.4521,48.46,Karnataka Gramin Bank
+2026-08,42,Chaitanya Godavari Grameena Bank,Regional rural bank,57.5756,89.33,10.5,0.16,0.1914,84.42,Chaitanya Godavari Grameena Bank
+2026-08,43,Telangana Grameena Bank,Regional rural bank,56.3829,87.03,12.4,0.57,0.1743,72.81,Telangana Grameena Bank
+2026-08,44,Maharashtra Gramin Bank,Regional rural bank,45.8746,84.4,14.36,1.23,0.0941,0,Maharashtra Gramin Bank
+2026-08,45,ESAF Small Finance Bank,Small finance bank,41.0929,90.6,8.63,0.77,0.1589,68.14,ESAF Small Finance Bank Ltd
+2026-08,46,Saraswat Co-operative Bank,Co-operative bank,36.4328,92.75,6.78,0.47,0.0922,87.2,Saraswat Co-operative Bank
+2026-08,47,Sarva Haryana Gramin Bank,Regional rural bank,33.2285,87.53,11.79,0.68,0.037,14.25,Sarva Haryana Gramin Bank
+2026-08,48,DBS Bank India,Foreign bank,33.1498,90.28,9.56,0.16,0.0071,6.06,DBS Bank India Limited
+2026-08,49,Equitas Small Finance Bank,Small finance bank,31.3402,86.76,13.02,0.21,0.1042,77.13,Equitas Small Finance Bank
+2026-08,50,One Mobikwik Systems,Other,30.0401,100,0,0,,0,One Mobikwik Systems Limited
+2026-09,1,State Bank of India,Public sector bank,6734.0802,90.34,9.28,0.38,18.2566,97.86,State Bank of India
+2026-09,2,Bank of Baroda,Public sector bank,1791.123,86.22,13.74,0.04,4.8494,97.94,Bank of Baroda
+2026-09,3,HDFC Bank,Private sector bank,1737.5628,93.07,6.92,0.01,3.3402,98.32,HDFC Bank Ltd.
+2026-09,4,Union Bank of India,Public sector bank,1563.796,88.34,11.34,0.32,5.2705,74.89,Union Bank of India
+2026-09,5,Punjab National Bank,Public sector bank,1531.682,89.08,10.86,0.06,7.4965,98.41,Punjab National Bank
+2026-09,6,Canara Bank,Public sector bank,1265.7522,90.49,9.23,0.28,3.9095,83.78,Canara Bank
+2026-09,7,Kotak Mahindra Bank,Private sector bank,1198.336,88.44,11.2,0.36,4.0661,63.4,Kotak Mahindra Bank
+2026-09,8,Axis Bank,Private sector bank,1051.6984,92.7,7.29,0.01,2.0361,98.98,Axis Bank Ltd.
+2026-09,9,India Post Payments Bank,Payments bank,928.1088,80.91,18.88,0.21,6.1921,94.58,India Post Payments Bank Limited
+2026-09,10,Indian Bank,Public sector bank,858.4595,88.42,11.51,0.08,2.2471,98.33,Indian Bank
+2026-09,11,ICICI Bank,Private sector bank,801.3892,94.41,4.87,0.73,2.1773,73.17,ICICI Bank Ltd.
+2026-09,12,Bank of India,Public sector bank,779.9673,90.02,9.74,0.24,2.9717,83.4,Bank of India
+2026-09,13,Airtel Payments Bank,Payments bank,759.5426,76.66,23.2,0.14,3.9329,95.73,Airtel Payments Bank Limited
+2026-09,14,Indian Overseas Bank,Public sector bank,483.1654,89.84,9.93,0.24,1.7988,85.56,Indian Overseas Bank
+2026-09,15,Central Bank of India,Public sector bank,472.2815,86.58,13.08,0.34,2.2837,75.69,Central Bank of India
+2026-09,16,UCO Bank,Public sector bank,368.98,87.24,12.72,0.04,1.3314,95.28,UCO Bank
+2026-09,17,Federal Bank,Private sector bank,309.4067,89.91,9.96,0.13,0.6989,99.81,Federal Bank Ltd.
+2026-09,18,Fino Payments Bank,Payments bank,291.3741,75.57,24.26,0.17,2.0131,85.37,Fino Payments Bank Ltd.
+2026-09,19,IndusInd Bank,Private sector bank,274.0721,84.59,15.09,0.32,1.3122,72.79,Indusind Bank Ltd.
+2026-09,20,Bank of Maharashtra,Public sector bank,271.5415,90.53,9.44,0.04,0.7629,94.16,Bank of Maharashtra
+2026-09,21,IDBI Bank,Private sector bank,235.7146,89.86,9.45,0.69,0.6997,77.38,IDBI Bank Ltd.
+2026-09,22,Tri O Tech Solutions Private,Other,224.053,100,0,0,0,0,Tri O Tech Solutions Private Limited
+2026-09,23,IDFC Bank,Private sector bank,183.9246,92.82,7.13,0.05,0.3065,94.08,IDFC Bank Ltd.
+2026-09,24,Yes Bank,Private sector bank,175.4954,92.1,7.78,0.12,0.2977,92.17,Yes Bank Ltd.
+2026-09,25,Karnataka Bank,Private sector bank,168.3573,89.9,10.08,0.03,0.3263,82.02,Karnataka Bank Ltd.
+2026-09,26,Jammu and Kashmir Bank,Private sector bank,130.9505,92.36,7.5,0.14,0.4228,73.43,The Jammu & Kashmir Bank Limited
+2026-09,27,Slice Small Finance Bank,Small finance bank,119.5687,94.61,5.36,0.03,0.3364,94.84,slice small Finance Bank Limited
+2026-09,28,Karur Vysya Bank,Private sector bank,114.587,91.76,7.83,0.41,0.3945,74.96,Karur Vysya Bank
+2026-09,29,Baroda U.P. Bank,Regional rural bank,110.7027,87.92,10.46,1.62,1.2336,72.61,Baroda U.P. Bank
+2026-09,30,Bandhan Bank,Private sector bank,108.763,93.31,6.57,0.12,0.4256,91.52,Bandhan Bank Limited
+2026-09,31,AU Small Finance Bank,Small finance bank,102.8289,85.35,14.49,0.15,0.3498,82.45,AU Small Finance Bank
+2026-09,32,Jio Payments Bank,Payments bank,97.5342,78.62,21.19,0.2,1.094,99.19,Jio Payments Bank Ltd
+2026-09,33,South Indian Bank,Private sector bank,90.7878,92.91,7.04,0.05,0.1792,91.82,The South Indian Bank Limited
+2026-09,34,NSDL Payments Bank,Payments bank,78.7583,77.7,21.2,1.1,0.9304,88.85,NSDL Payments Bank Limited
+2026-09,35,Rajasthan Marudhara Gramin Bank,Regional rural bank,77.6269,83.28,15.88,0.85,0.5397,76.98,Rajasthan Marudhara Gramin Bank
+2026-09,36,Punjab and Sind Bank,Public sector bank,76.7877,84.82,13.32,1.86,0.4478,71.24,Punjab And Sind Bank
+2026-09,37,Tamilnad Mercantile Bank,Private sector bank,71.8726,90.74,9.15,0.11,0.1439,92.91,Tamilnad Mercantile Bank Limited
+2026-09,38,Ujjivan Small Finance Bank,Small finance bank,69.1864,85.63,14.17,0.19,0.2195,88.67,Ujjivan Small Finance Bank Limited
+2026-09,39,Kerala Gramin Bank,Regional rural bank,69.062,92.35,7.3,0.36,0.2217,93.34,Kerala Gramin Bank
+2026-09,40,Karnataka Gramin Bank,Regional rural bank,66.4963,87.71,11.96,0.34,0.2139,95.67,Karnataka Gramin Bank
+2026-09,41,City Union Bank,Private sector bank,66.3811,91.18,8.69,0.13,0.128,99.15,City Union Bank
+2026-09,42,Chaitanya Godavari Grameena Bank,Regional rural bank,55.8063,88.35,11.06,0.58,0.2327,69.06,Chaitanya Godavari Grameena Bank
+2026-09,43,Telangana Grameena Bank,Regional rural bank,54.7677,87.14,12.63,0.23,0.1598,80.21,Telangana Grameena Bank
+2026-09,44,Maharashtra Gramin Bank,Regional rural bank,45.4238,84.57,14.24,1.19,0.2052,54.72,Maharashtra Gramin Bank
+2026-09,45,ESAF Small Finance Bank,Small finance bank,38.7777,94.93,3.47,1.6,0.2876,45.1,ESAF Small Finance Bank Ltd
+2026-09,46,Saraswat Co-operative Bank,Co-operative bank,35.7869,93,6.64,0.36,0.0855,90.92,Saraswat Co-Operative Bank
+2026-09,47,Sarva Haryana Gramin Bank,Regional rural bank,33.0457,87.44,12.04,0.53,0.1529,88.87,Sarva Haryana Gramin Bank
+2026-09,48,DBS Bank India,Foreign bank,32.0522,90.62,9.22,0.15,0.076,92.42,DBS Bank India Limited
+2026-09,49,One Mobikwik Systems,Other,31.8535,100,0,0,0,0,One Mobikwik Systems Limited
+2026-09,50,Equitas Small Finance Bank,Small finance bank,30.403,86.69,13.1,0.21,0.0893,81.82,Equitas Small Finance Bank
+2026-10,1,State Bank of India,Public sector bank,7160.2882,89.18,9.72,1.09,20.4617,91.64,State Bank of India
+2026-10,2,Bank of Baroda,Public sector bank,1902.8745,85.54,14.14,0.32,6.2301,97.25,Bank of Baroda
+2026-10,3,HDFC Bank,Private sector bank,1858.7035,92.66,7.31,0.03,4.1952,99.24,HDFC Bank Ltd.
+2026-10,4,Union Bank of India,Public sector bank,1657.4812,88.69,10.97,0.34,6.3366,79.93,Union Bank of India
+2026-10,5,Punjab National Bank,Public sector bank,1626.9953,87.92,11.9,0.18,8.5919,95.61,Punjab National Bank
+2026-10,6,Canara Bank,Public sector bank,1343.572,90.44,9.4,0.16,4.4185,91.99,Canara Bank
+2026-10,7,Kotak Mahindra Bank,Private sector bank,1279.0119,88.37,11.62,0.02,3.3093,96.39,Kotak Mahindra Bank
+2026-10,8,Axis Bank,Private sector bank,1131.9231,92.39,7.58,0.03,2.5804,98.17,Axis Bank Ltd.
+2026-10,9,India Post Payments Bank,Payments bank,983.0805,79.43,19.42,1.15,7.1428,85.75,India Post Payments Bank Limited
+2026-10,10,Indian Bank,Public sector bank,914.758,87.62,12.15,0.24,3.2841,90.71,Indian Bank
+2026-10,11,ICICI Bank,Private sector bank,858.3103,94.94,5.05,0.01,1.6421,98.69,ICICI Bank Ltd.
+2026-10,12,Bank of India,Public sector bank,837.7798,89.54,10.12,0.34,4.1879,73.29,Bank of India
+2026-10,13,Airtel Payments Bank,Payments bank,736.6556,80.64,19.26,0.09,4.202,98.9,Airtel Payments Bank Limited
+2026-10,14,Indian Overseas Bank,Public sector bank,515.5222,89.35,10.58,0.07,1.8505,97.28,Indian Overseas Bank
+2026-10,15,Central Bank of India,Public sector bank,513.0193,86.53,13.15,0.32,2.4641,82.97,Central Bank of India
+2026-10,16,UCO Bank,Public sector bank,389.1713,86.97,13,0.03,1.5715,97.14,UCO Bank
+2026-10,17,Federal Bank,Private sector bank,320.442,89.38,10.58,0.04,0.8159,99.15,Federal Bank Ltd.
+2026-10,18,Fino Payments Bank,Payments bank,306.0512,76.36,23.47,0.18,2.3772,83.86,Fino Payments Bank Ltd.
+2026-10,19,Bank of Maharashtra,Public sector bank,296.089,89.76,10.2,0.04,0.905,96.03,Bank of Maharashtra
+2026-10,20,IndusInd Bank,Private sector bank,295.0919,84.11,15.26,0.63,1.749,64.73,Indusind Bank Ltd.
+2026-10,21,IDBI Bank,Private sector bank,253.0317,89.87,9.65,0.48,0.8295,85.04,IDBI Bank Ltd.
+2026-10,22,Tri O Tech Solutions Private,Other,245.0206,100,0,0,0,0,Tri O Tech Solutions Private Limited
+2026-10,23,IDFC Bank,Private sector bank,205.3283,92.73,7.19,0.08,0.3956,85.05,IDFC Bank Ltd.
+2026-10,24,Yes Bank,Private sector bank,189.6754,92.22,7.68,0.1,0.3503,91.7,Yes Bank Ltd.
+2026-10,25,Karnataka Bank,Private sector bank,176.3645,89.42,10.53,0.05,0.4471,70.11,Karnataka Bank Ltd.
+2026-10,26,Slice Small Finance Bank,Small finance bank,136.2595,94.44,5.47,0.09,0.3974,98.57,Slice Small Finance Bank Limited
+2026-10,27,Jammu and Kashmir Bank,Private sector bank,135.3398,91.94,7.83,0.23,0.5306,70.09,The Jammu & Kashmir Bank Limited
+2026-10,28,Baroda U.P. Bank,Regional rural bank,121.5598,87.12,10.61,2.27,1.6215,66.1,Baroda U.P. Bank
+2026-10,29,Karur Vysya Bank,Private sector bank,119.6554,91.48,8.34,0.18,0.4092,87,Karur Vysya Bank
+2026-10,30,Bandhan Bank,Private sector bank,115.8122,93.44,6.5,0.07,0.5149,96.22,Bandhan Bank Limited
+2026-10,31,AU Small Finance Bank,Small finance bank,110.4412,84.43,15.5,0.08,0.3895,92.58,AU Small Finance Bank
+2026-10,32,Jio Payments Bank,Payments bank,102.0898,77.95,21.79,0.26,1.1329,98.61,Jio Payments Bank Ltd
+2026-10,33,South Indian Bank,Private sector bank,93.7613,92.4,7.48,0.12,0.2204,94.23,The South Indian Bank Limited
+2026-10,34,NSDL Payments Bank,Payments bank,81.3937,78.67,21.12,0.2,0.7572,95.13,NSDL Payments Bank Limited
+2026-10,35,Rajasthan Marudhara Gramin Bank,Regional rural bank,81.3582,82.65,16.58,0.77,0.6398,78.77,Rajasthan Marudhara Gramin Bank
+2026-10,36,Punjab and Sind Bank,Public sector bank,81.1321,85.37,13.72,0.92,0.4444,76.69,Punjab And Sind Bank
+2026-10,37,Tamilnad Mercantile Bank,Private sector bank,74.6401,89.98,9.63,0.39,0.1923,91.54,Tamilnad Mercantile Bank Limited
+2026-10,38,Kerala Gramin Bank,Regional rural bank,73.5976,91.89,7.55,0.56,0.3658,84.13,Kerala Gramin Bank
+2026-10,39,Ujjivan Small Finance Bank,Small finance bank,73.1921,85.04,14.7,0.26,0.2778,86.75,Ujjivan Small Finance Bank Limited
+2026-10,40,Karnataka Gramin Bank,Regional rural bank,71.1362,87.66,12.16,0.19,0.3524,82.87,Karnataka Gramin Bank
+2026-10,41,City Union Bank,Private sector bank,69.1705,90.71,9.07,0.22,0.1873,99.78,City Union Bank
+2026-10,42,Chaitanya Godavari Grameena Bank,Regional rural bank,59.568,88.17,11.63,0.2,0.2423,90.69,Chaitanya Godavari Grameena Bank
+2026-10,43,Telangana Grameena Bank,Regional rural bank,57.864,85.57,13.04,1.39,0.3589,57.42,Telangana Grameena Bank
+2026-10,44,Maharashtra Gramin Bank,Regional rural bank,49.5084,84.8,14.19,1.01,0.2295,53.01,Maharashtra Gramin Bank
+2026-10,45,Saraswat Co-operative Bank,Co-operative bank,39.349,91.61,7.93,0.46,0.1114,84.48,Saraswat Co-Operative Bank
+2026-10,46,ESAF Small Finance Bank,Small finance bank,36.4217,94.96,3.97,1.06,0.2095,67.68,Esaf Small Finance Bank Ltd
+2026-10,47,One Mobikwik Systems,Other,35.6518,100,0,0,0,0,One Mobikwik Systems Limited
+2026-10,48,Sarva Haryana Gramin Bank,Regional rural bank,34.8435,86.42,12.97,0.61,0.1759,92.06,Sarva Haryana Gramin Bank
+2026-10,49,DBS Bank India,Foreign bank,33.3371,90.72,9.06,0.22,0.0995,91.16,DBS Bank India Limited
+2026-10,50,Equitas Small Finance Bank,Small finance bank,31.9025,86.52,13.23,0.25,0.1143,77.84,Equitas Small Finance Bank
